@@ -1,3 +1,1 @@
-const key=(student,chapter)=>`cst-v1:${student}:${chapter}`;
-export function readHistory(student,chapter){try{const x=JSON.parse(localStorage.getItem(key(student,chapter))||'[]');return Array.isArray(x)?x:[]}catch{return []}}
-export function saveHistory(student,chapter,history){localStorage.setItem(key(student,chapter),JSON.stringify(history));}
+window.CSTprogress={key(student){return 'cst4-ga-v3:'+student},read(student){try{const x=JSON.parse(localStorage.getItem(this.key(student))||'[]');return Array.isArray(x)?x:[]}catch{return []}},save(student,h){try{localStorage.setItem(this.key(student),JSON.stringify(h));return true}catch{return false}}};

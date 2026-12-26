@@ -1,1127 +1,1052 @@
 [
   {
-    "id": "CH01-Q001",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 1,
-    "question": "Soit f(x) = 2x -3. Quelle est la valeur de f(2) ?",
-    "choix": [
-      "-1",
-      "24",
-      "3",
-      "1"
+    "id": "GA-01-Q001",
+    "skill": "GA-01",
+    "concept": "Accroissement des abscisses",
+    "q": "On considère les points A(−3 ; 4) et B(5 ; 7). Quel est l’accroissement Δx lorsqu’on passe de A à B ?",
+    "options": [
+      "2",
+      "8",
+      "−8",
+      "11"
     ],
-    "reponse": 3,
-    "explication": "On remplace x par 2 : 2 × 2 -3 = 1."
+    "answer": 1,
+    "explain": "Δx = 5 − (−3) = 8."
   },
   {
-    "id": "CH01-Q002",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 2,
-    "question": "Soit f(x) = 3x -2. Quelle est la valeur de f(3) ?",
-    "choix": [
+    "id": "GA-01-Q002",
+    "skill": "GA-01",
+    "concept": "Accroissement des abscisses",
+    "q": "On considère les points A(7 ; 1) et B(2 ; 8). Quel est l’accroissement Δx lorsqu’on passe de A à B ?",
+    "options": [
+      "5",
+      "−5",
+      "6",
+      "−6"
+    ],
+    "answer": 1,
+    "explain": "Δx = 2 − 7 = −5."
+  },
+  {
+    "id": "GA-01-Q003",
+    "skill": "GA-01",
+    "concept": "Accroissement des abscisses",
+    "q": "On considère les points A(−6 ; 2) et B(−1 ; 9). Quel est l’accroissement Δx lorsqu’on passe de A à B ?",
+    "options": [
+      "−7",
+      "−5",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explain": "Δx = −1 − (−6) = 5."
+  },
+  {
+    "id": "GA-02-Q001",
+    "skill": "GA-02",
+    "concept": "Accroissement des ordonnées",
+    "q": "On considère les points A(2 ; 9) et B(6 ; −1). Quel est l’accroissement Δy lorsqu’on passe de A à B ?",
+    "options": [
       "10",
+      "−8",
+      "−10",
+      "4"
+    ],
+    "answer": 2,
+    "explain": "Δy = −1 − 9 = −10."
+  },
+  {
+    "id": "GA-02-Q002",
+    "skill": "GA-02",
+    "concept": "Accroissement des ordonnées",
+    "q": "On considère les points A(0 ; −4) et B(3 ; 5). Quel est l’accroissement Δy lorsqu’on passe de A à B ?",
+    "options": [
+      "1",
+      "−9",
+      "9",
+      "3"
+    ],
+    "answer": 2,
+    "explain": "Δy = 5 − (−4) = 9."
+  },
+  {
+    "id": "GA-02-Q003",
+    "skill": "GA-02",
+    "concept": "Accroissement des ordonnées",
+    "q": "On considère les points A(−2 ; 7) et B(8 ; 3). Quel est l’accroissement Δy lorsqu’on passe de A à B ?",
+    "options": [
+      "−4",
       "4",
+      "10",
+      "−10"
+    ],
+    "answer": 0,
+    "explain": "Δy = 3 − 7 = −4."
+  },
+  {
+    "id": "GA-03-Q001",
+    "skill": "GA-03",
+    "concept": "Pente entre deux points",
+    "q": "Quelle est la pente de la droite passant par les points A(2 ; 3) et B(6 ; 11) ?",
+    "options": [
+      "0,5",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "m = (11−3)/(6−2) = 2."
+  },
+  {
+    "id": "GA-03-Q002",
+    "skill": "GA-03",
+    "concept": "Pente entre deux points",
+    "q": "Quelle est la pente de la droite passant par les points A(−1 ; 5) et B(3 ; −3) ?",
+    "options": [
+      "2",
+      "−2",
+      "−1/2",
+      "8"
+    ],
+    "answer": 1,
+    "explain": "m = (−3−5)/(3−(−1)) = −8/4 = −2."
+  },
+  {
+    "id": "GA-03-Q003",
+    "skill": "GA-03",
+    "concept": "Pente entre deux points",
+    "q": "Quelle est la pente de la droite passant par les points A(0 ; −2) et B(6 ; 1) ?",
+    "options": [
+      "2",
+      "−1/2",
+      "1/2",
+      "3"
+    ],
+    "answer": 2,
+    "explain": "m = (1−(−2))/(6−0) = 3/6 = 1/2."
+  },
+  {
+    "id": "GA-04-Q001",
+    "skill": "GA-04",
+    "concept": "Pente lue sur un graphique",
+    "q": "Sur un graphique, une droite passe par (0 ; 2) et (3 ; −4). Quelle est sa pente ?",
+    "options": [
+      "−2",
+      "2",
+      "−6",
+      "−1/2"
+    ],
+    "answer": 0,
+    "explain": "m = (−4−2)/(3−0) = −2."
+  },
+  {
+    "id": "GA-04-Q002",
+    "skill": "GA-04",
+    "concept": "Pente lue sur un graphique",
+    "q": "Une droite passe par les points repérés (−2 ; 1) et (2 ; 3). Quelle est sa pente ?",
+    "options": [
+      "1/2",
+      "2",
+      "−1/2",
+      "4"
+    ],
+    "answer": 0,
+    "explain": "m = (3−1)/(2−(−2)) = 2/4."
+  },
+  {
+    "id": "GA-04-Q003",
+    "skill": "GA-04",
+    "concept": "Pente lue sur un graphique",
+    "q": "Une droite passe par les points repérés (1 ; 5) et (4 ; 5). Quelle est sa pente ?",
+    "options": [
+      "5",
+      "3",
+      "0",
+      "indéfinie"
+    ],
+    "answer": 2,
+    "explain": "Les ordonnées sont égales : Δy = 0, donc m = 0."
+  },
+  {
+    "id": "GA-05-Q001",
+    "skill": "GA-05",
+    "concept": "Nature de la pente",
+    "q": "Une droite verticale : comment qualifier sa pente ?",
+    "options": [
+      "nulle",
+      "positive",
+      "négative",
+      "indéfinie"
+    ],
+    "answer": 3,
+    "explain": "Δx = 0 : pente indéfinie."
+  },
+  {
+    "id": "GA-05-Q002",
+    "skill": "GA-05",
+    "concept": "Nature de la pente",
+    "q": "Une droite qui descend de gauche à droite : comment qualifier sa pente ?",
+    "options": [
+      "positive",
+      "négative",
+      "nulle",
+      "indéfinie"
+    ],
+    "answer": 1,
+    "explain": "Quand x augmente, y diminue : pente négative."
+  },
+  {
+    "id": "GA-05-Q003",
+    "skill": "GA-05",
+    "concept": "Nature de la pente",
+    "q": "Une droite horizontale : comment qualifier sa pente ?",
+    "options": [
+      "positive",
+      "indéfinie",
+      "nulle",
+      "négative"
+    ],
+    "answer": 2,
+    "explain": "Δy = 0, donc pente nulle."
+  },
+  {
+    "id": "GA-06-Q001",
+    "skill": "GA-06",
+    "concept": "Équation depuis deux points",
+    "q": "Quelle est l’équation de la droite passant par A(0 ; 1) et B(2 ; 5) ?",
+    "options": [
+      "y = 2x + 1",
+      "y = x + 2",
+      "y = 2x − 1",
+      "y = 4x + 1"
+    ],
+    "answer": 0,
+    "explain": "m = 2 et b = 1."
+  },
+  {
+    "id": "GA-06-Q002",
+    "skill": "GA-06",
+    "concept": "Équation depuis deux points",
+    "q": "Quelle est l’équation de la droite passant par A(0 ; −2) et B(3 ; 4) ?",
+    "options": [
+      "y = 2x + 2",
+      "y = 2x − 2",
+      "y = 3x − 2",
+      "y = −2x − 2"
+    ],
+    "answer": 1,
+    "explain": "m = 6/3 = 2 et b = −2."
+  },
+  {
+    "id": "GA-06-Q003",
+    "skill": "GA-06",
+    "concept": "Équation depuis deux points",
+    "q": "Quelle est l’équation de la droite passant par A(1 ; 4) et B(3 ; 0) ?",
+    "options": [
+      "y = −2x + 6",
+      "y = 2x + 2",
+      "y = −2x + 2",
+      "y = −4x + 8"
+    ],
+    "answer": 0,
+    "explain": "m = −4/2 = −2 et b = 4 − (−2)(1) = 6."
+  },
+  {
+    "id": "GA-07-Q001",
+    "skill": "GA-07",
+    "concept": "Équation avec point et pente",
+    "q": "Quelle est l’équation de la droite de pente 3 passant par le point A(2 ; 1) ?",
+    "options": [
+      "y = 3x + 1",
+      "y = 3x − 5",
+      "y = −3x + 7",
+      "y = 3x + 5"
+    ],
+    "answer": 1,
+    "explain": "b = 1 − 3×2 = −5."
+  },
+  {
+    "id": "GA-07-Q002",
+    "skill": "GA-07",
+    "concept": "Équation avec point et pente",
+    "q": "Quelle est l’équation de la droite de pente −2 passant par le point A(1 ; 5) ?",
+    "options": [
+      "y = −2x + 7",
+      "y = 2x + 3",
+      "y = −2x + 3",
+      "y = −x + 6"
+    ],
+    "answer": 0,
+    "explain": "b = 5 − (−2)(1) = 7."
+  },
+  {
+    "id": "GA-07-Q003",
+    "skill": "GA-07",
+    "concept": "Équation avec point et pente",
+    "q": "Quelle est l’équation de la droite de pente 1/2 passant par le point A(4 ; 0) ?",
+    "options": [
+      "y = (1/2)x + 2",
+      "y = 2x − 8",
+      "y = (1/2)x − 2",
+      "y = −(1/2)x + 2"
+    ],
+    "answer": 2,
+    "explain": "b = 0 − (1/2)×4 = −2."
+  },
+  {
+    "id": "GA-08-Q001",
+    "skill": "GA-08",
+    "concept": "Forme générale vers fonctionnelle",
+    "q": "Quelle est la forme fonctionnelle de l’équation 2x + y − 7 = 0 ?",
+    "options": [
+      "y = 2x − 7",
+      "y = −2x + 7",
+      "y = 7x − 2",
+      "y = −2x − 7"
+    ],
+    "answer": 1,
+    "explain": "Isoler y : y = −2x + 7."
+  },
+  {
+    "id": "GA-08-Q002",
+    "skill": "GA-08",
+    "concept": "Forme générale vers fonctionnelle",
+    "q": "Quelle est la forme fonctionnelle de l’équation 3x − y + 2 = 0 ?",
+    "options": [
+      "y = 3x + 2",
+      "y = −3x − 2",
+      "y = 3x − 2",
+      "y = −3x + 2"
+    ],
+    "answer": 0,
+    "explain": "−y = −3x − 2, donc y = 3x + 2."
+  },
+  {
+    "id": "GA-08-Q003",
+    "skill": "GA-08",
+    "concept": "Forme générale vers fonctionnelle",
+    "q": "Quelle est la forme fonctionnelle de l’équation 4x + 2y − 6 = 0 ?",
+    "options": [
+      "y = −4x + 6",
+      "y = 2x − 3",
+      "y = −2x + 3",
+      "y = 2x + 3"
+    ],
+    "answer": 2,
+    "explain": "2y = −4x + 6, donc y = −2x + 3."
+  },
+  {
+    "id": "GA-09-Q001",
+    "skill": "GA-09",
+    "concept": "Pente et ordonnée à l’origine",
+    "q": "Quelles sont la pente m et l’ordonnée à l’origine b de la droite d’équation 4x − 2y + 6 = 0 ?",
+    "options": [
+      "m = −2, b = 3",
+      "m = 4, b = 6",
+      "m = 2, b = 3",
+      "m = 2, b = −3"
+    ],
+    "answer": 2,
+    "explain": "y = 2x + 3."
+  },
+  {
+    "id": "GA-09-Q002",
+    "skill": "GA-09",
+    "concept": "Pente et ordonnée à l’origine",
+    "q": "Quelles sont la pente m et l’ordonnée à l’origine b de la droite d’équation y = −3x + 5 ?",
+    "options": [
+      "m = 5, b = −3",
+      "m = −3, b = 5",
+      "m = 3, b = 5",
+      "m = −3, b = −5"
+    ],
+    "answer": 1,
+    "explain": "Dans y = mx + b, m = −3 et b = 5."
+  },
+  {
+    "id": "GA-09-Q003",
+    "skill": "GA-09",
+    "concept": "Pente et ordonnée à l’origine",
+    "q": "Quelles sont la pente m et l’ordonnée à l’origine b de la droite d’équation x + 2y − 8 = 0 ?",
+    "options": [
+      "m = 1/2, b = 4",
+      "m = −2, b = 8",
+      "m = −1/2, b = 4",
+      "m = −1/2, b = −4"
+    ],
+    "answer": 2,
+    "explain": "2y = −x + 8, donc y = −(1/2)x + 4."
+  },
+  {
+    "id": "GA-10-Q001",
+    "skill": "GA-10",
+    "concept": "Équation depuis un graphique",
+    "q": "Une droite coupe l’axe y à −3 et passe par (2 ; 1). Quelle est son équation ?",
+    "options": [
+      "y = 2x − 3",
+      "y = −2x − 3",
+      "y = 2x + 3",
+      "y = x − 3"
+    ],
+    "answer": 0,
+    "explain": "m = (1+3)/2 = 2, b = −3."
+  },
+  {
+    "id": "GA-10-Q002",
+    "skill": "GA-10",
+    "concept": "Équation depuis un graphique",
+    "q": "Une droite coupe l’axe y à 4 et passe par (2 ; 0). Quelle est son équation ?",
+    "options": [
+      "y = 2x + 4",
+      "y = −2x + 4",
+      "y = −4x + 2",
+      "y = x + 4"
+    ],
+    "answer": 1,
+    "explain": "m = (0−4)/2 = −2, b = 4."
+  },
+  {
+    "id": "GA-10-Q003",
+    "skill": "GA-10",
+    "concept": "Équation depuis un graphique",
+    "q": "Une droite coupe l’axe y à 1 et passe par (4 ; 3). Quelle est son équation ?",
+    "options": [
+      "y = 2x + 1",
+      "y = (1/2)x − 1",
+      "y = (1/2)x + 1",
+      "y = 4x + 1"
+    ],
+    "answer": 2,
+    "explain": "m = (3−1)/4 = 1/2, b = 1."
+  },
+  {
+    "id": "GA-11-Q001",
+    "skill": "GA-11",
+    "concept": "Parallélisme",
+    "q": "Laquelle des droites proposées est parallèle à la droite d’équation y = 3x − 2 ?",
+    "options": [
+      "y = −3x + 1",
+      "y = (1/3)x + 4",
+      "y = 3x + 5",
+      "y = −(1/3)x + 5"
+    ],
+    "answer": 2,
+    "explain": "Même pente 3, ordonnée à l’origine différente."
+  },
+  {
+    "id": "GA-11-Q002",
+    "skill": "GA-11",
+    "concept": "Parallélisme",
+    "q": "Laquelle des droites proposées est parallèle à la droite d’équation y = −2x + 1 ?",
+    "options": [
+      "y = 2x + 1",
+      "y = −2x − 4",
+      "y = −(1/2)x + 2",
+      "y = (1/2)x + 2"
+    ],
+    "answer": 1,
+    "explain": "Même pente −2."
+  },
+  {
+    "id": "GA-11-Q003",
+    "skill": "GA-11",
+    "concept": "Parallélisme",
+    "q": "Les droites x = 2 et x = −5 sont…",
+    "options": [
+      "perpendiculaires",
+      "parallèles",
+      "sécantes non perpendiculaires",
+      "confondues"
+    ],
+    "answer": 1,
+    "explain": "Ce sont deux droites verticales distinctes."
+  },
+  {
+    "id": "GA-12-Q001",
+    "skill": "GA-12",
+    "concept": "Perpendicularité",
+    "q": "Quelle est la pente d’une droite perpendiculaire à une droite de pente 2 ?",
+    "options": [
+      "2",
+      "−2",
+      "1/2",
+      "−1/2"
+    ],
+    "answer": 3,
+    "explain": "2 × (−1/2) = −1."
+  },
+  {
+    "id": "GA-12-Q002",
+    "skill": "GA-12",
+    "concept": "Perpendicularité",
+    "q": "Quelle est la pente d’une droite perpendiculaire à une droite de pente −3 ?",
+    "options": [
+      "−1/3",
+      "3",
+      "1/3",
+      "−3"
+    ],
+    "answer": 2,
+    "explain": "−3 × 1/3 = −1."
+  },
+  {
+    "id": "GA-12-Q003",
+    "skill": "GA-12",
+    "concept": "Perpendicularité",
+    "q": "Une droite verticale est perpendiculaire à une droite…",
+    "options": [
+      "de pente 1",
+      "horizontale",
+      "de pente −1",
+      "verticale"
+    ],
+    "answer": 1,
+    "explain": "Verticale et horizontale forment un angle droit."
+  },
+  {
+    "id": "GA-13-Q001",
+    "skill": "GA-13",
+    "concept": "Parallèle par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(1 ; 4) et parallèle à la droite d’équation y = −2x + 3 ?",
+    "options": [
+      "y = 2x + 2",
+      "y = −2x + 2",
+      "y = −2x + 6",
+      "y = −2x + 3"
+    ],
+    "answer": 2,
+    "explain": "m = −2, b = 4 + 2 = 6."
+  },
+  {
+    "id": "GA-13-Q002",
+    "skill": "GA-13",
+    "concept": "Parallèle par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(2 ; 1) et parallèle à la droite d’équation y = 3x − 4 ?",
+    "options": [
+      "y = 3x − 5",
+      "y = −3x + 7",
+      "y = 3x + 5",
+      "y = 3x − 4"
+    ],
+    "answer": 0,
+    "explain": "m = 3, b = 1 − 6 = −5."
+  },
+  {
+    "id": "GA-13-Q003",
+    "skill": "GA-13",
+    "concept": "Parallèle par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(0 ; −3) et parallèle à la droite d’équation y = (1/2)x + 2 ?",
+    "options": [
+      "y = −(1/2)x − 3",
+      "y = (1/2)x − 3",
+      "y = 2x − 3",
+      "y = (1/2)x + 2"
+    ],
+    "answer": 1,
+    "explain": "Même pente 1/2 et b = −3."
+  },
+  {
+    "id": "GA-14-Q001",
+    "skill": "GA-14",
+    "concept": "Perpendiculaire par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(2 ; 3) et perpendiculaire à la droite d’équation y = 2x + 1 ?",
+    "options": [
+      "y = −2x + 7",
+      "y = (1/2)x + 2",
+      "y = −(1/2)x + 4",
+      "y = 2x − 1"
+    ],
+    "answer": 2,
+    "explain": "m = −1/2, b = 3 + 1 = 4."
+  },
+  {
+    "id": "GA-14-Q002",
+    "skill": "GA-14",
+    "concept": "Perpendiculaire par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(1 ; 2) et perpendiculaire à la droite d’équation y = −x + 4 ?",
+    "options": [
+      "y = x + 1",
+      "y = −x + 3",
+      "y = x − 1",
+      "y = −x + 1"
+    ],
+    "answer": 0,
+    "explain": "Pente 1, b = 2 − 1 = 1."
+  },
+  {
+    "id": "GA-14-Q003",
+    "skill": "GA-14",
+    "concept": "Perpendiculaire par un point",
+    "q": "Quelle est l’équation de la droite passant par le point A(−2 ; 1) et perpendiculaire à la droite d’équation y = (1/3)x + 2 ?",
+    "options": [
+      "y = 3x + 7",
+      "y = −3x − 5",
+      "y = −(1/3)x + 1",
+      "y = −3x + 7"
+    ],
+    "answer": 1,
+    "explain": "Pente −3; b = 1 − (−3)(−2) = −5."
+  },
+  {
+    "id": "GA-15-Q001",
+    "skill": "GA-15",
+    "concept": "Alignement de points",
+    "q": "A(0 ; 1), B(2 ; 5), C(3 ; 7) sont-ils alignés ?",
+    "options": [
+      "Oui, pentes égales",
+      "Non, x différents",
+      "Non, pentes 2 et 3",
+      "Oui, car y augmente"
+    ],
+    "answer": 0,
+    "explain": "mAB = 4/2 = 2 et mBC = 2/1 = 2."
+  },
+  {
+    "id": "GA-15-Q002",
+    "skill": "GA-15",
+    "concept": "Alignement de points",
+    "q": "A(0 ; 0), B(2 ; 4), C(3 ; 5) sont-ils alignés ?",
+    "options": [
+      "Oui, tous positifs",
+      "Oui, mêmes pentes",
+      "Non, pentes différentes",
+      "Non, x différents"
+    ],
+    "answer": 2,
+    "explain": "mAB = 2 et mBC = 1."
+  },
+  {
+    "id": "GA-15-Q003",
+    "skill": "GA-15",
+    "concept": "Alignement de points",
+    "q": "A(−1 ; 3), B(1 ; −1), C(3 ; −5) sont-ils alignés ?",
+    "options": [
+      "Non, pentes opposées",
+      "Oui, pente −2",
+      "Oui, pente 2",
+      "Non, ordonnées négatives"
+    ],
+    "answer": 1,
+    "explain": "mAB = −4/2 = −2 et mBC = −4/2 = −2."
+  },
+  {
+    "id": "GA-16-Q001",
+    "skill": "GA-16",
+    "concept": "Distance entre deux points",
+    "q": "Quelle est la distance entre les points A(1 ; 2) et B(4 ; 6) ?",
+    "options": [
+      "5",
       "7",
-      "6"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 3 : 3 × 3 -2 = 7."
-  },
-  {
-    "id": "CH01-Q003",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 3,
-    "question": "Soit f(x) = 4x -1. Quelle est la valeur de f(4) ?",
-    "choix": [
-      "38",
-      "11",
-      "15",
-      "19"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 4 : 4 × 4 -1 = 15."
-  },
-  {
-    "id": "CH01-Q004",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 1,
-    "question": "Soit f(x) = 5x +0. Quelle est la valeur de f(5) ?",
-    "choix": [
-      "26",
-      "20",
       "25",
-      "30"
+      "√7"
     ],
-    "reponse": 2,
-    "explication": "On remplace x par 5 : 5 × 5 +0 = 25."
+    "answer": 0,
+    "explain": "√(3²+4²) = 5."
   },
   {
-    "id": "CH01-Q005",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 2,
-    "question": "Soit f(x) = 6x +1. Quelle est la valeur de f(6) ?",
-    "choix": [
-      "43",
-      "31",
-      "39",
-      "37"
-    ],
-    "reponse": 3,
-    "explication": "On remplace x par 6 : 6 × 6 +1 = 37."
-  },
-  {
-    "id": "CH01-Q006",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 3,
-    "question": "Soit f(x) = 2x +2. Quelle est la valeur de f(7) ?",
-    "choix": [
-      "16",
-      "18",
+    "id": "GA-16-Q002",
+    "skill": "GA-16",
+    "concept": "Distance entre deux points",
+    "q": "Quelle est la distance entre les points A(−2 ; 1) et B(4 ; 9) ?",
+    "options": [
+      "8",
+      "10",
       "14",
-      "19"
+      "100"
     ],
-    "reponse": 0,
-    "explication": "On remplace x par 7 : 2 × 7 +2 = 16."
+    "answer": 1,
+    "explain": "√(6²+8²) = 10."
   },
   {
-    "id": "CH01-Q007",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 1,
-    "question": "Soit f(x) = 3x +3. Quelle est la valeur de f(8) ?",
-    "choix": [
-      "31",
-      "27",
-      "24",
-      "30"
-    ],
-    "reponse": 1,
-    "explication": "On remplace x par 8 : 3 × 8 +3 = 27."
-  },
-  {
-    "id": "CH01-Q008",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 2,
-    "question": "Soit f(x) = 4x -3. Quelle est la valeur de f(9) ?",
-    "choix": [
-      "29",
-      "37",
-      "31",
-      "33"
-    ],
-    "reponse": 3,
-    "explication": "On remplace x par 9 : 4 × 9 -3 = 33."
-  },
-  {
-    "id": "CH01-Q009",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 3,
-    "question": "Soit f(x) = 5x -2. Quelle est la valeur de f(10) ?",
-    "choix": [
-      "53",
-      "47",
-      "48",
-      "43"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 10 : 5 × 10 -2 = 48."
-  },
-  {
-    "id": "CH01-Q010",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 1,
-    "question": "Soit f(x) = 6x -1. Quelle est la valeur de f(11) ?",
-    "choix": [
-      "65",
-      "88",
-      "71",
-      "59"
-    ],
-    "reponse": 0,
-    "explication": "On remplace x par 11 : 6 × 11 -1 = 65."
-  },
-  {
-    "id": "CH01-Q011",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 2,
-    "question": "Soit f(x) = 2x +0. Quelle est la valeur de f(12) ?",
-    "choix": [
-      "25",
-      "22",
-      "24",
-      "26"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 12 : 2 × 12 +0 = 24."
-  },
-  {
-    "id": "CH01-Q012",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 3,
-    "question": "Soit f(x) = 3x +1. Quelle est la valeur de f(13) ?",
-    "choix": [
-      "43",
-      "40",
-      "37",
-      "42"
-    ],
-    "reponse": 1,
-    "explication": "On remplace x par 13 : 3 × 13 +1 = 40."
-  },
-  {
-    "id": "CH01-Q013",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 1,
-    "question": "Soit f(x) = 4x +2. Quelle est la valeur de f(14) ?",
-    "choix": [
-      "54",
-      "62",
-      "61",
-      "58"
-    ],
-    "reponse": 3,
-    "explication": "On remplace x par 14 : 4 × 14 +2 = 58."
-  },
-  {
-    "id": "CH01-Q014",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 2,
-    "question": "Soit f(x) = 5x +3. Quelle est la valeur de f(15) ?",
-    "choix": [
-      "82",
-      "73",
-      "78",
-      "83"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 15 : 5 × 15 +3 = 78."
-  },
-  {
-    "id": "CH01-Q015",
-    "chapitre": "01",
-    "competence": "FON-01 · Calculer une image",
-    "difficulte": 3,
-    "question": "Soit f(x) = 6x -3. Quelle est la valeur de f(16) ?",
-    "choix": [
-      "99",
-      "87",
-      "93",
-      "91"
-    ],
-    "reponse": 2,
-    "explication": "On remplace x par 16 : 6 × 16 -3 = 93."
-  },
-  {
-    "id": "CH01-Q016",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 1,
-    "question": "Pour f(x) = 2x + 1, quel est l’antécédent de 3 ?",
-    "choix": [
-      "2",
-      "1",
-      "0",
-      "3"
-    ],
-    "reponse": 1,
-    "explication": "On résout 2x + 1 = 3, donc x = (3 - 1)/2 = 1."
-  },
-  {
-    "id": "CH01-Q017",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 2,
-    "question": "Pour f(x) = 3x + 2, quel est l’antécédent de 8 ?",
-    "choix": [
-      "2",
-      "1",
-      "4",
-      "3"
-    ],
-    "reponse": 0,
-    "explication": "On résout 3x + 2 = 8, donc x = (8 - 2)/3 = 2."
-  },
-  {
-    "id": "CH01-Q018",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 3,
-    "question": "Pour f(x) = 4x + 3, quel est l’antécédent de 15 ?",
-    "choix": [
-      "2",
-      "3",
-      "5",
-      "4"
-    ],
-    "reponse": 1,
-    "explication": "On résout 4x + 3 = 15, donc x = (15 - 3)/4 = 3."
-  },
-  {
-    "id": "CH01-Q019",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 1,
-    "question": "Pour f(x) = 5x + 4, quel est l’antécédent de 24 ?",
-    "choix": [
-      "3",
-      "5",
-      "4",
-      "6"
-    ],
-    "reponse": 2,
-    "explication": "On résout 5x + 4 = 24, donc x = (24 - 4)/5 = 4."
-  },
-  {
-    "id": "CH01-Q020",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 2,
-    "question": "Pour f(x) = 6x + 1, quel est l’antécédent de 31 ?",
-    "choix": [
-      "5",
+    "id": "GA-16-Q003",
+    "skill": "GA-16",
+    "concept": "Distance entre deux points",
+    "q": "Quelle est la distance entre les points A(1 ; 1) et B(4 ; 5) ?",
+    "options": [
+      "√7",
       "7",
-      "6",
-      "4"
-    ],
-    "reponse": 0,
-    "explication": "On résout 6x + 1 = 31, donc x = (31 - 1)/6 = 5."
-  },
-  {
-    "id": "CH01-Q021",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 3,
-    "question": "Pour f(x) = 2x + 2, quel est l’antécédent de 14 ?",
-    "choix": [
-      "6",
       "5",
-      "7",
-      "8"
+      "25"
     ],
-    "reponse": 0,
-    "explication": "On résout 2x + 2 = 14, donc x = (14 - 2)/2 = 6."
+    "answer": 2,
+    "explain": "√(3²+4²) = 5."
   },
   {
-    "id": "CH01-Q022",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 1,
-    "question": "Pour f(x) = 3x + 3, quel est l’antécédent de 24 ?",
-    "choix": [
-      "9",
-      "7",
-      "6",
-      "8"
+    "id": "GA-17-Q001",
+    "skill": "GA-17",
+    "concept": "Point milieu",
+    "q": "Quelles sont les coordonnées du milieu du segment reliant A(−2 ; 4) et B(6 ; 10) ?",
+    "options": [
+      "(4,14)",
+      "(2,7)",
+      "(−4,−6)",
+      "(8,6)"
     ],
-    "reponse": 1,
-    "explication": "On résout 3x + 3 = 24, donc x = (24 - 3)/3 = 7."
+    "answer": 1,
+    "explain": "((−2+6)/2,(4+10)/2) = (2,7)."
   },
   {
-    "id": "CH01-Q023",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 2,
-    "question": "Pour f(x) = 4x + 4, quel est l’antécédent de 36 ?",
-    "choix": [
-      "10",
-      "9",
+    "id": "GA-17-Q002",
+    "skill": "GA-17",
+    "concept": "Point milieu",
+    "q": "Quelles sont les coordonnées du milieu du segment reliant A(1 ; −3) et B(7 ; 5) ?",
+    "options": [
+      "(8,2)",
+      "(3,4)",
+      "(4,1)",
+      "(6,8)"
+    ],
+    "answer": 2,
+    "explain": "((1+7)/2,(−3+5)/2) = (4,1)."
+  },
+  {
+    "id": "GA-17-Q003",
+    "skill": "GA-17",
+    "concept": "Point milieu",
+    "q": "Quelles sont les coordonnées du milieu du segment reliant A(−5 ; −1) et B(3 ; 7) ?",
+    "options": [
+      "(−1,3)",
+      "(−2,6)",
+      "(4,4)",
+      "(1,−3)"
+    ],
+    "answer": 0,
+    "explain": "((−5+3)/2,(−1+7)/2) = (−1,3)."
+  },
+  {
+    "id": "GA-18-Q001",
+    "skill": "GA-18",
+    "concept": "Extrémité depuis milieu",
+    "q": "Le point M(3 ; 5) est le milieu du segment AB et A(1 ; 2) est une extrémité. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(2,3)",
+      "(5,8)",
+      "(4,7)",
+      "(6,10)"
+    ],
+    "answer": 1,
+    "explain": "B = 2M − A = (5,8)."
+  },
+  {
+    "id": "GA-18-Q002",
+    "skill": "GA-18",
+    "concept": "Extrémité depuis milieu",
+    "q": "Le point M(0 ; 2) est le milieu du segment AB et A(−4 ; 5) est une extrémité. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(4,−1)",
+      "(−4,7)",
+      "(2,−3)",
+      "(4,1)"
+    ],
+    "answer": 0,
+    "explain": "B = (0−(−4),4−5) = (4,−1)."
+  },
+  {
+    "id": "GA-18-Q003",
+    "skill": "GA-18",
+    "concept": "Extrémité depuis milieu",
+    "q": "Le point M(−1 ; −2) est le milieu du segment AB et A(3 ; 1) est une extrémité. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(2,−1)",
+      "(−5,−5)",
+      "(−4,−3)",
+      "(1,−1)"
+    ],
+    "answer": 1,
+    "explain": "B = (−2−3,−4−1) = (−5,−5)."
+  },
+  {
+    "id": "GA-19-Q001",
+    "skill": "GA-19",
+    "concept": "Point de partage",
+    "q": "On considère A(0 ; 0) et B(12 ; 6). Le point P se situe au tiers du trajet de A vers B. Quelles sont les coordonnées de P ?",
+    "options": [
+      "(6,3)",
+      "(8,4)",
+      "(3,2)",
+      "(4,2)"
+    ],
+    "answer": 3,
+    "explain": "P = A + (1/3)(B−A) = (4,2)."
+  },
+  {
+    "id": "GA-19-Q002",
+    "skill": "GA-19",
+    "concept": "Point de partage",
+    "q": "On considère A(2 ; 4) et B(10 ; 12). Le point P se situe au quart du trajet de A vers B. Quelles sont les coordonnées de P ?",
+    "options": [
+      "(4,6)",
+      "(6,8)",
+      "(8,10)",
+      "(2,2)"
+    ],
+    "answer": 0,
+    "explain": "P = (2,4) + (1/4)(8,8) = (4,6)."
+  },
+  {
+    "id": "GA-19-Q003",
+    "skill": "GA-19",
+    "concept": "Point de partage",
+    "q": "On considère A(−3 ; 1) et B(9 ; 5). Le point P se situe aux trois quarts du trajet de A vers B. Quelles sont les coordonnées de P ?",
+    "options": [
+      "(3,3)",
+      "(6,4)",
+      "(9,5)",
+      "(0,2)"
+    ],
+    "answer": 1,
+    "explain": "P = (−3,1) + (3/4)(12,4) = (6,4)."
+  },
+  {
+    "id": "GA-20-Q001",
+    "skill": "GA-20",
+    "concept": "Extrémité depuis partage",
+    "q": "Le point P(6 ; 3) est le milieu du segment AB, et A(2 ; 1) est une extrémité. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(8,4)",
+      "(10,5)",
+      "(4,2)",
+      "(12,6)"
+    ],
+    "answer": 1,
+    "explain": "B = 2P − A = (10,5)."
+  },
+  {
+    "id": "GA-20-Q002",
+    "skill": "GA-20",
+    "concept": "Extrémité depuis partage",
+    "q": "On considère A(0 ; 0) et P(3 ; 2). Le point P se situe au quart du trajet de A vers B. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(6,4)",
+      "(9,6)",
+      "(12,8)",
+      "(3,8)"
+    ],
+    "answer": 2,
+    "explain": "B = A + 4(P−A) = (12,8)."
+  },
+  {
+    "id": "GA-20-Q003",
+    "skill": "GA-20",
+    "concept": "Extrémité depuis partage",
+    "q": "On considère A(1 ; 2) et P(5 ; 6). Le point P se situe aux deux tiers du trajet de A vers B. Quelles sont les coordonnées de B ?",
+    "options": [
+      "(7,8)",
+      "(6,7)",
+      "(9,10)",
+      "(4,4)"
+    ],
+    "answer": 0,
+    "explain": "B = A + (3/2)(P−A) = (1,2)+(6,6) = (7,8)."
+  },
+  {
+    "id": "GA-21-Q001",
+    "skill": "GA-21",
+    "concept": "Droites remarquables",
+    "q": "Comment appelle-t-on la droite reliant un sommet au milieu du côté opposé ?",
+    "options": [
+      "Médiatrice",
+      "Hauteur",
+      "Médiane",
+      "Bissectrice"
+    ],
+    "answer": 2,
+    "explain": "Définition de la médiane."
+  },
+  {
+    "id": "GA-21-Q002",
+    "skill": "GA-21",
+    "concept": "Droites remarquables",
+    "q": "Comment appelle-t-on la droite perpendiculaire à un segment passant par son milieu ?",
+    "options": [
+      "Médiane",
+      "Médiatrice",
+      "Bissectrice",
+      "Hauteur"
+    ],
+    "answer": 1,
+    "explain": "Définition de la médiatrice."
+  },
+  {
+    "id": "GA-21-Q003",
+    "skill": "GA-21",
+    "concept": "Droites remarquables",
+    "q": "Comment appelle-t-on la droite issue d’un sommet et perpendiculaire au côté opposé ?",
+    "options": [
+      "Hauteur",
+      "Médiane",
+      "Bissectrice",
+      "Médiatrice"
+    ],
+    "answer": 0,
+    "explain": "Définition de la hauteur."
+  },
+  {
+    "id": "GA-22-Q001",
+    "skill": "GA-22",
+    "concept": "Équation d’une médiane",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(4 ; 0) et C(0 ; 6), quelle est l’équation de la médiane issue de A ?",
+    "options": [
+      "y = (3/2)x",
+      "y = 3x",
+      "y = −(3/2)x",
+      "y = (2/3)x"
+    ],
+    "answer": 0,
+    "explain": "Milieu BC = (2,3); pente depuis A = 3/2."
+  },
+  {
+    "id": "GA-22-Q002",
+    "skill": "GA-22",
+    "concept": "Équation d’une médiane",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(6 ; 0) et C(0 ; 4), quelle est l’équation de la médiane issue de A ?",
+    "options": [
+      "y = (2/3)x",
+      "y = (3/2)x",
+      "y = −(2/3)x",
+      "y = 2x"
+    ],
+    "answer": 0,
+    "explain": "Milieu BC = (3,2), donc pente 2/3."
+  },
+  {
+    "id": "GA-22-Q003",
+    "skill": "GA-22",
+    "concept": "Équation d’une médiane",
+    "q": "Dans le triangle de sommets A(1 ; 1), B(1 ; 5) et C(5 ; 1), quelle est l’équation de la médiane issue de A ?",
+    "options": [
+      "y = x",
+      "y = −x + 2",
+      "y = x + 1",
+      "y = 2x − 1"
+    ],
+    "answer": 0,
+    "explain": "Milieu BC = (3,3). Droite par (1,1) et (3,3) : y = x."
+  },
+  {
+    "id": "GA-23-Q001",
+    "skill": "GA-23",
+    "concept": "Équation d’une médiatrice",
+    "q": "Quelle est l’équation de la médiatrice du segment reliant A(0 ; 0) et B(4 ; 0) ?",
+    "options": [
+      "y = 2",
+      "x = 4",
+      "y = 0",
+      "x = 2"
+    ],
+    "answer": 3,
+    "explain": "Milieu (2,0), médiatrice verticale."
+  },
+  {
+    "id": "GA-23-Q002",
+    "skill": "GA-23",
+    "concept": "Équation d’une médiatrice",
+    "q": "Quelle est l’équation de la médiatrice du segment reliant A(2 ; 0) et B(2 ; 6) ?",
+    "options": [
+      "x = 2",
+      "y = 3",
+      "x = 3",
+      "y = 6"
+    ],
+    "answer": 1,
+    "explain": "Milieu (2,3), médiatrice horizontale."
+  },
+  {
+    "id": "GA-23-Q003",
+    "skill": "GA-23",
+    "concept": "Équation d’une médiatrice",
+    "q": "Quelle est l’équation de la médiatrice du segment reliant A(0 ; 0) et B(2 ; 2) ?",
+    "options": [
+      "y = x + 2",
+      "y = −x + 2",
+      "y = −x + 1",
+      "y = x"
+    ],
+    "answer": 1,
+    "explain": "Milieu (1,1), pente du segment 1, donc médiatrice de pente −1 : y = −x + 2."
+  },
+  {
+    "id": "GA-24-Q001",
+    "skill": "GA-24",
+    "concept": "Équation d’une hauteur",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(4 ; 0) et C(1 ; 3), quelle est l’équation de la hauteur issue de C ?",
+    "options": [
+      "y = 3",
+      "x = 1",
+      "y = x + 2",
+      "x = 3"
+    ],
+    "answer": 1,
+    "explain": "AB horizontale, hauteur verticale par C."
+  },
+  {
+    "id": "GA-24-Q002",
+    "skill": "GA-24",
+    "concept": "Équation d’une hauteur",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(0 ; 5) et C(3 ; 2), quelle est l’équation de la hauteur issue de C ?",
+    "options": [
+      "x = 3",
+      "y = 2",
+      "y = 3",
+      "x = 0"
+    ],
+    "answer": 1,
+    "explain": "AB verticale, hauteur horizontale par C."
+  },
+  {
+    "id": "GA-24-Q003",
+    "skill": "GA-24",
+    "concept": "Équation d’une hauteur",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(2 ; 2) et C(0 ; 4), quelle est l’équation de la hauteur issue de C ?",
+    "options": [
+      "y = x + 4",
+      "y = −x + 4",
+      "y = −2x + 4",
+      "x = 0"
+    ],
+    "answer": 1,
+    "explain": "AB pente 1, hauteur pente −1 par (0,4)."
+  },
+  {
+    "id": "GA-25-Q001",
+    "skill": "GA-25",
+    "concept": "Problème combiné",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(6 ; 0) et C(0 ; 8), quelle est la longueur de la médiane issue de C ?",
+    "options": [
+      "5",
       "8",
+      "√73",
+      "√89"
+    ],
+    "answer": 2,
+    "explain": "Milieu AB = (3,0); distance à C = √(3²+8²) = √73."
+  },
+  {
+    "id": "GA-25-Q002",
+    "skill": "GA-25",
+    "concept": "Problème combiné",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(8 ; 0) et C(0 ; 3), quelle est la longueur de la médiane issue de C ?",
+    "options": [
+      "4",
+      "5",
+      "√73",
       "7"
     ],
-    "reponse": 2,
-    "explication": "On résout 4x + 4 = 36, donc x = (36 - 4)/4 = 8."
+    "answer": 1,
+    "explain": "Milieu AB = (4,0); distance à C = √(4²+3²) = 5."
   },
   {
-    "id": "CH01-Q024",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 3,
-    "question": "Pour f(x) = 5x + 1, quel est l’antécédent de 46 ?",
-    "choix": [
-      "10",
-      "8",
+    "id": "GA-25-Q003",
+    "skill": "GA-25",
+    "concept": "Problème combiné",
+    "q": "Dans le triangle de sommets A(0 ; 0), B(0 ; 10) et C(6 ; 0), quelle est la longueur de la médiane issue de C ?",
+    "options": [
+      "√61",
       "11",
-      "9"
-    ],
-    "reponse": 3,
-    "explication": "On résout 5x + 1 = 46, donc x = (46 - 1)/5 = 9."
-  },
-  {
-    "id": "CH01-Q025",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 1,
-    "question": "Pour f(x) = 6x + 2, quel est l’antécédent de 8 ?",
-    "choix": [
-      "3",
-      "2",
-      "0",
-      "1"
-    ],
-    "reponse": 3,
-    "explication": "On résout 6x + 2 = 8, donc x = (8 - 2)/6 = 1."
-  },
-  {
-    "id": "CH01-Q026",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 2,
-    "question": "Pour f(x) = 2x + 3, quel est l’antécédent de 7 ?",
-    "choix": [
-      "4",
-      "3",
-      "1",
-      "2"
-    ],
-    "reponse": 3,
-    "explication": "On résout 2x + 3 = 7, donc x = (7 - 3)/2 = 2."
-  },
-  {
-    "id": "CH01-Q027",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 3,
-    "question": "Pour f(x) = 3x + 4, quel est l’antécédent de 13 ?",
-    "choix": [
       "5",
-      "3",
-      "4",
-      "2"
+      "√136"
     ],
-    "reponse": 1,
-    "explication": "On résout 3x + 4 = 13, donc x = (13 - 4)/3 = 3."
-  },
-  {
-    "id": "CH01-Q028",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 1,
-    "question": "Pour f(x) = 4x + 1, quel est l’antécédent de 17 ?",
-    "choix": [
-      "3",
-      "6",
-      "5",
-      "4"
-    ],
-    "reponse": 3,
-    "explication": "On résout 4x + 1 = 17, donc x = (17 - 1)/4 = 4."
-  },
-  {
-    "id": "CH01-Q029",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 2,
-    "question": "Pour f(x) = 5x + 2, quel est l’antécédent de 27 ?",
-    "choix": [
-      "5",
-      "7",
-      "6",
-      "4"
-    ],
-    "reponse": 0,
-    "explication": "On résout 5x + 2 = 27, donc x = (27 - 2)/5 = 5."
-  },
-  {
-    "id": "CH01-Q030",
-    "chapitre": "01",
-    "competence": "FON-02 · Déterminer un antécédent",
-    "difficulte": 3,
-    "question": "Pour f(x) = 6x + 3, quel est l’antécédent de 39 ?",
-    "choix": [
-      "7",
-      "8",
-      "5",
-      "6"
-    ],
-    "reponse": 3,
-    "explication": "On résout 6x + 3 = 39, donc x = (39 - 3)/6 = 6."
-  },
-  {
-    "id": "CH01-Q031",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 1,
-    "question": "Une droite passe par A(0; -2) et B(2; 0). Quelle est sa pente ?",
-    "choix": [
-      "2",
-      "-1",
-      "1",
-      "3"
-    ],
-    "reponse": 2,
-    "explication": "La pente vaut (0 - -2)/(2 - 0) = 1."
-  },
-  {
-    "id": "CH01-Q032",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 2,
-    "question": "Une droite passe par A(1; 1) et B(3; 5). Quelle est sa pente ?",
-    "choix": [
-      "4",
-      "-2",
-      "2",
-      "3"
-    ],
-    "reponse": 2,
-    "explication": "La pente vaut (5 - 1)/(3 - 1) = 2."
-  },
-  {
-    "id": "CH01-Q033",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 3,
-    "question": "Une droite passe par A(2; 6) et B(4; 12). Quelle est sa pente ?",
-    "choix": [
-      "-3",
-      "3",
-      "5",
-      "4"
-    ],
-    "reponse": 1,
-    "explication": "La pente vaut (12 - 6)/(4 - 2) = 3."
-  },
-  {
-    "id": "CH01-Q034",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 1,
-    "question": "Une droite passe par A(3; 13) et B(5; 21). Quelle est sa pente ?",
-    "choix": [
-      "6",
-      "5",
-      "4",
-      "-4"
-    ],
-    "reponse": 2,
-    "explication": "La pente vaut (21 - 13)/(5 - 3) = 4."
-  },
-  {
-    "id": "CH01-Q035",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 2,
-    "question": "Une droite passe par A(0; 2) et B(2; 12). Quelle est sa pente ?",
-    "choix": [
-      "5",
-      "-5",
-      "6",
-      "7"
-    ],
-    "reponse": 0,
-    "explication": "La pente vaut (12 - 2)/(2 - 0) = 5."
-  },
-  {
-    "id": "CH01-Q036",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 3,
-    "question": "Une droite passe par A(1; 4) et B(3; 16). Quelle est sa pente ?",
-    "choix": [
-      "8",
-      "7",
-      "-6",
-      "6"
-    ],
-    "reponse": 3,
-    "explication": "La pente vaut (16 - 4)/(3 - 1) = 6."
-  },
-  {
-    "id": "CH01-Q037",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 1,
-    "question": "Une droite passe par A(2; 13) et B(4; 27). Quelle est sa pente ?",
-    "choix": [
-      "7",
-      "-7",
-      "9",
-      "8"
-    ],
-    "reponse": 0,
-    "explication": "La pente vaut (27 - 13)/(4 - 2) = 7."
-  },
-  {
-    "id": "CH01-Q038",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 2,
-    "question": "Une droite passe par A(3; 3) et B(5; 5). Quelle est sa pente ?",
-    "choix": [
-      "-1",
-      "3",
-      "2",
-      "1"
-    ],
-    "reponse": 3,
-    "explication": "La pente vaut (5 - 3)/(5 - 3) = 1."
-  },
-  {
-    "id": "CH01-Q039",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 3,
-    "question": "Une droite passe par A(0; 1) et B(2; 5). Quelle est sa pente ?",
-    "choix": [
-      "4",
-      "2",
-      "3",
-      "-2"
-    ],
-    "reponse": 1,
-    "explication": "La pente vaut (5 - 1)/(2 - 0) = 2."
-  },
-  {
-    "id": "CH01-Q040",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 1,
-    "question": "Une droite passe par A(1; 5) et B(3; 11). Quelle est sa pente ?",
-    "choix": [
-      "5",
-      "4",
-      "-3",
-      "3"
-    ],
-    "reponse": 3,
-    "explication": "La pente vaut (11 - 5)/(3 - 1) = 3."
-  },
-  {
-    "id": "CH01-Q041",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 2,
-    "question": "Une droite passe par A(2; 6) et B(4; 14). Quelle est sa pente ?",
-    "choix": [
-      "-4",
-      "4",
-      "5",
-      "6"
-    ],
-    "reponse": 1,
-    "explication": "La pente vaut (14 - 6)/(4 - 2) = 4."
-  },
-  {
-    "id": "CH01-Q042",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 3,
-    "question": "Une droite passe par A(3; 14) et B(5; 24). Quelle est sa pente ?",
-    "choix": [
-      "6",
-      "7",
-      "-5",
-      "5"
-    ],
-    "reponse": 3,
-    "explication": "La pente vaut (24 - 14)/(5 - 3) = 5."
-  },
-  {
-    "id": "CH01-Q043",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 1,
-    "question": "Une droite passe par A(0; 0) et B(2; 12). Quelle est sa pente ?",
-    "choix": [
-      "7",
-      "-6",
-      "8",
-      "6"
-    ],
-    "reponse": 3,
-    "explication": "La pente vaut (12 - 0)/(2 - 0) = 6."
-  },
-  {
-    "id": "CH01-Q044",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 2,
-    "question": "Une droite passe par A(1; 8) et B(3; 22). Quelle est sa pente ?",
-    "choix": [
-      "9",
-      "7",
-      "-7",
-      "8"
-    ],
-    "reponse": 1,
-    "explication": "La pente vaut (22 - 8)/(3 - 1) = 7."
-  },
-  {
-    "id": "CH01-Q045",
-    "chapitre": "01",
-    "competence": "FON-03 · Calculer une pente",
-    "difficulte": 3,
-    "question": "Une droite passe par A(2; 4) et B(4; 6). Quelle est sa pente ?",
-    "choix": [
-      "1",
-      "2",
-      "3",
-      "-1"
-    ],
-    "reponse": 0,
-    "explication": "La pente vaut (6 - 4)/(4 - 2) = 1."
-  },
-  {
-    "id": "CH01-Q046",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 1,
-    "question": "Le coût C(x) = 1x -3 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "13",
-      "1",
-      "3",
-      "2"
-    ],
-    "reponse": 1,
-    "explication": "Le coefficient de x, soit 1, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q047",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 2,
-    "question": "Le coût C(x) = 2x -2 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "2",
-      "4",
-      "3",
-      "12"
-    ],
-    "reponse": 0,
-    "explication": "Le coefficient de x, soit 2, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q048",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 3,
-    "question": "Le coût C(x) = 3x -1 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "11",
-      "4",
-      "3",
-      "5"
-    ],
-    "reponse": 2,
-    "explication": "Le coefficient de x, soit 3, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q049",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 1,
-    "question": "Le coût C(x) = 4x +0 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "10",
-      "5",
-      "6",
-      "4"
-    ],
-    "reponse": 3,
-    "explication": "Le coefficient de x, soit 4, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q050",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 2,
-    "question": "Le coût C(x) = 5x +1 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "5",
-      "7",
-      "11",
-      "6"
-    ],
-    "reponse": 0,
-    "explication": "Le coefficient de x, soit 5, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q051",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 3,
-    "question": "Le coût C(x) = 6x +2 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "12",
-      "8",
-      "6",
-      "7"
-    ],
-    "reponse": 2,
-    "explication": "Le coefficient de x, soit 6, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q052",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 1,
-    "question": "Le coût C(x) = 1x +3 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "2",
-      "3",
-      "1",
-      "13"
-    ],
-    "reponse": 2,
-    "explication": "Le coefficient de x, soit 1, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q053",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 2,
-    "question": "Le coût C(x) = 2x -3 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "2",
-      "4",
-      "13",
-      "3"
-    ],
-    "reponse": 0,
-    "explication": "Le coefficient de x, soit 2, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q054",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 3,
-    "question": "Le coût C(x) = 3x -2 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "3",
-      "5",
-      "12",
-      "4"
-    ],
-    "reponse": 0,
-    "explication": "Le coefficient de x, soit 3, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q055",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 1,
-    "question": "Le coût C(x) = 4x -1 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "6",
-      "4",
-      "11",
-      "5"
-    ],
-    "reponse": 1,
-    "explication": "Le coefficient de x, soit 4, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q056",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 2,
-    "question": "Le coût C(x) = 5x +0 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "10",
-      "7",
-      "6",
-      "5"
-    ],
-    "reponse": 3,
-    "explication": "Le coefficient de x, soit 5, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q057",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 3,
-    "question": "Le coût C(x) = 6x +1 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "7",
-      "6",
-      "11",
-      "8"
-    ],
-    "reponse": 1,
-    "explication": "Le coefficient de x, soit 6, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q058",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 1,
-    "question": "Le coût C(x) = 1x +2 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "1",
-      "2",
-      "3",
-      "12"
-    ],
-    "reponse": 0,
-    "explication": "Le coefficient de x, soit 1, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q059",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 2,
-    "question": "Le coût C(x) = 2x +3 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "4",
-      "2",
-      "13",
-      "3"
-    ],
-    "reponse": 1,
-    "explication": "Le coefficient de x, soit 2, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q060",
-    "chapitre": "01",
-    "competence": "FON-04 · Interpréter une fonction affine",
-    "difficulte": 3,
-    "question": "Le coût C(x) = 3x -3 représente un tarif selon x unités. De combien le coût augmente-t-il pour chaque unité supplémentaire ?",
-    "choix": [
-      "5",
-      "3",
-      "4",
-      "13"
-    ],
-    "reponse": 1,
-    "explication": "Le coefficient de x, soit 3, représente la variation du coût par unité."
-  },
-  {
-    "id": "CH01-Q061",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 1,
-    "question": "Un service facture 1 $ de frais fixes et 2 $ par heure. Quel est le coût pour 2 heures ?",
-    "choix": [
-      "3 $",
-      "4 $",
-      "5 $",
-      "7 $"
-    ],
-    "reponse": 2,
-    "explication": "Coût = 1 + 2 × 2 = 5 $."
-  },
-  {
-    "id": "CH01-Q062",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 2,
-    "question": "Un service facture 2 $ de frais fixes et 3 $ par heure. Quel est le coût pour 3 heures ?",
-    "choix": [
-      "11 $",
-      "9 $",
-      "14 $",
-      "8 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 2 + 3 × 3 = 11 $."
-  },
-  {
-    "id": "CH01-Q063",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 3,
-    "question": "Un service facture 3 $ de frais fixes et 4 $ par heure. Quel est le coût pour 4 heures ?",
-    "choix": [
-      "23 $",
-      "15 $",
-      "16 $",
-      "19 $"
-    ],
-    "reponse": 3,
-    "explication": "Coût = 3 + 4 × 4 = 19 $."
-  },
-  {
-    "id": "CH01-Q064",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 1,
-    "question": "Un service facture 4 $ de frais fixes et 5 $ par heure. Quel est le coût pour 5 heures ?",
-    "choix": [
-      "29 $",
-      "25 $",
-      "24 $",
-      "34 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 4 + 5 × 5 = 29 $."
-  },
-  {
-    "id": "CH01-Q065",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 2,
-    "question": "Un service facture 5 $ de frais fixes et 6 $ par heure. Quel est le coût pour 6 heures ?",
-    "choix": [
-      "41 $",
-      "35 $",
-      "47 $",
-      "36 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 5 + 6 × 6 = 41 $."
-  },
-  {
-    "id": "CH01-Q066",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 3,
-    "question": "Un service facture 1 $ de frais fixes et 7 $ par heure. Quel est le coût pour 7 heures ?",
-    "choix": [
-      "43 $",
-      "50 $",
-      "49 $",
-      "57 $"
-    ],
-    "reponse": 1,
-    "explication": "Coût = 1 + 7 × 7 = 50 $."
-  },
-  {
-    "id": "CH01-Q067",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 1,
-    "question": "Un service facture 2 $ de frais fixes et 2 $ par heure. Quel est le coût pour 8 heures ?",
-    "choix": [
-      "16 $",
-      "103 $",
-      "20 $",
-      "18 $"
-    ],
-    "reponse": 3,
-    "explication": "Coût = 2 + 2 × 8 = 18 $."
-  },
-  {
-    "id": "CH01-Q068",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 2,
-    "question": "Un service facture 3 $ de frais fixes et 3 $ par heure. Quel est le coût pour 2 heures ?",
-    "choix": [
-      "103 $",
-      "9 $",
-      "12 $",
-      "6 $"
-    ],
-    "reponse": 1,
-    "explication": "Coût = 3 + 3 × 2 = 9 $."
-  },
-  {
-    "id": "CH01-Q069",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 3,
-    "question": "Un service facture 4 $ de frais fixes et 4 $ par heure. Quel est le coût pour 3 heures ?",
-    "choix": [
-      "103 $",
-      "12 $",
-      "20 $",
-      "16 $"
-    ],
-    "reponse": 3,
-    "explication": "Coût = 4 + 4 × 3 = 16 $."
-  },
-  {
-    "id": "CH01-Q070",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 1,
-    "question": "Un service facture 5 $ de frais fixes et 5 $ par heure. Quel est le coût pour 4 heures ?",
-    "choix": [
-      "25 $",
-      "103 $",
-      "30 $",
-      "20 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 5 + 5 × 4 = 25 $."
-  },
-  {
-    "id": "CH01-Q071",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 2,
-    "question": "Un service facture 1 $ de frais fixes et 6 $ par heure. Quel est le coût pour 5 heures ?",
-    "choix": [
-      "31 $",
-      "30 $",
-      "25 $",
-      "37 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 1 + 6 × 5 = 31 $."
-  },
-  {
-    "id": "CH01-Q072",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 3,
-    "question": "Un service facture 2 $ de frais fixes et 7 $ par heure. Quel est le coût pour 6 heures ?",
-    "choix": [
-      "51 $",
-      "37 $",
-      "44 $",
-      "42 $"
-    ],
-    "reponse": 2,
-    "explication": "Coût = 2 + 7 × 6 = 44 $."
-  },
-  {
-    "id": "CH01-Q073",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 1,
-    "question": "Un service facture 3 $ de frais fixes et 2 $ par heure. Quel est le coût pour 7 heures ?",
-    "choix": [
-      "17 $",
-      "14 $",
-      "15 $",
-      "19 $"
-    ],
-    "reponse": 0,
-    "explication": "Coût = 3 + 2 × 7 = 17 $."
-  },
-  {
-    "id": "CH01-Q074",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 2,
-    "question": "Un service facture 4 $ de frais fixes et 3 $ par heure. Quel est le coût pour 8 heures ?",
-    "choix": [
-      "31 $",
-      "24 $",
-      "25 $",
-      "28 $"
-    ],
-    "reponse": 3,
-    "explication": "Coût = 4 + 3 × 8 = 28 $."
-  },
-  {
-    "id": "CH01-Q075",
-    "chapitre": "01",
-    "competence": "FON-05 · Résoudre une situation",
-    "difficulte": 3,
-    "question": "Un service facture 5 $ de frais fixes et 4 $ par heure. Quel est le coût pour 2 heures ?",
-    "choix": [
-      "8 $",
-      "9 $",
-      "17 $",
-      "13 $"
-    ],
-    "reponse": 3,
-    "explication": "Coût = 5 + 4 × 2 = 13 $."
+    "answer": 0,
+    "explain": "Milieu AB = (0,5); distance à C = √(6²+5²) = √61."
   }
 ]
