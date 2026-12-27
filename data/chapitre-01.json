@@ -677,13 +677,13 @@
     "concept": "Point milieu",
     "q": "Quelles sont les coordonnées du milieu du segment reliant A(−2 ; 4) et B(6 ; 10) ?",
     "options": [
-      "(4,14)",
-      "(2,7)",
-      "(−4,−6)",
-      "(8,6)"
+      "(4 ; 14)",
+      "(2 ; 7)",
+      "(−4 ; −6)",
+      "(8 ; 6)"
     ],
     "answer": 1,
-    "explain": "((−2+6)/2,(4+10)/2) = (2,7)."
+    "explain": "((−2+6)/2,(4+10)/2) = (2 ; 7)."
   },
   {
     "id": "GA-17-Q002",
@@ -691,13 +691,13 @@
     "concept": "Point milieu",
     "q": "Quelles sont les coordonnées du milieu du segment reliant A(1 ; −3) et B(7 ; 5) ?",
     "options": [
-      "(8,2)",
-      "(3,4)",
-      "(4,1)",
-      "(6,8)"
+      "(8 ; 2)",
+      "(3 ; 4)",
+      "(4 ; 1)",
+      "(6 ; 8)"
     ],
     "answer": 2,
-    "explain": "((1+7)/2,(−3+5)/2) = (4,1)."
+    "explain": "((1+7)/2,(−3+5)/2) = (4 ; 1)."
   },
   {
     "id": "GA-17-Q003",
@@ -705,13 +705,13 @@
     "concept": "Point milieu",
     "q": "Quelles sont les coordonnées du milieu du segment reliant A(−5 ; −1) et B(3 ; 7) ?",
     "options": [
-      "(−1,3)",
-      "(−2,6)",
-      "(4,4)",
-      "(1,−3)"
+      "(−1 ; 3)",
+      "(−2 ; 6)",
+      "(4 ; 4)",
+      "(1 ; −3)"
     ],
     "answer": 0,
-    "explain": "((−5+3)/2,(−1+7)/2) = (−1,3)."
+    "explain": "((−5+3)/2,(−1+7)/2) = (−1 ; 3)."
   },
   {
     "id": "GA-18-Q001",
@@ -719,13 +719,13 @@
     "concept": "Extrémité depuis milieu",
     "q": "Le point M(3 ; 5) est le milieu du segment AB et A(1 ; 2) est une extrémité. Quelles sont les coordonnées de B ?",
     "options": [
-      "(2,3)",
-      "(5,8)",
-      "(4,7)",
-      "(6,10)"
+      "(2 ; 3)",
+      "(5 ; 8)",
+      "(4 ; 7)",
+      "(6 ; 10)"
     ],
     "answer": 1,
-    "explain": "B = 2M − A = (5,8)."
+    "explain": "B = 2M − A = (5 ; 8)."
   },
   {
     "id": "GA-18-Q002",
@@ -733,13 +733,13 @@
     "concept": "Extrémité depuis milieu",
     "q": "Le point M(0 ; 2) est le milieu du segment AB et A(−4 ; 5) est une extrémité. Quelles sont les coordonnées de B ?",
     "options": [
-      "(4,−1)",
-      "(−4,7)",
-      "(2,−3)",
-      "(4,1)"
+      "(4 ; −1)",
+      "(−4 ; 7)",
+      "(2 ; −3)",
+      "(4 ; 1)"
     ],
     "answer": 0,
-    "explain": "B = (0−(−4),4−5) = (4,−1)."
+    "explain": "B = (0−(−4),4−5) = (4 ; −1)."
   },
   {
     "id": "GA-18-Q003",
@@ -747,13 +747,13 @@
     "concept": "Extrémité depuis milieu",
     "q": "Le point M(−1 ; −2) est le milieu du segment AB et A(3 ; 1) est une extrémité. Quelles sont les coordonnées de B ?",
     "options": [
-      "(2,−1)",
-      "(−5,−5)",
-      "(−4,−3)",
-      "(1,−1)"
+      "(2 ; −1)",
+      "(−5 ; −5)",
+      "(−4 ; −3)",
+      "(1 ; −1)"
     ],
     "answer": 1,
-    "explain": "B = (−2−3,−4−1) = (−5,−5)."
+    "explain": "B = (−2−3,−4−1) = (−5 ; −5)."
   },
   {
     "id": "GA-19-Q001",
@@ -761,13 +761,13 @@
     "concept": "Point de partage",
     "q": "On considère A(0 ; 0) et B(12 ; 6). Le point P se situe au tiers du trajet de A vers B. Quelles sont les coordonnées de P ?",
     "options": [
-      "(6,3)",
-      "(8,4)",
-      "(3,2)",
-      "(4,2)"
+      "(6 ; 3)",
+      "(8 ; 4)",
+      "(3 ; 2)",
+      "(4 ; 2)"
     ],
     "answer": 3,
-    "explain": "P = A + (1/3)(B−A) = (4,2)."
+    "explain": "P = A + (1/3)(B−A) = (4 ; 2)."
   },
   {
     "id": "GA-19-Q002",
@@ -775,13 +775,13 @@
     "concept": "Point de partage",
     "q": "On considère A(2 ; 4) et B(10 ; 12). Le point P se situe au quart du trajet de A vers B. Quelles sont les coordonnées de P ?",
     "options": [
-      "(4,6)",
-      "(6,8)",
-      "(8,10)",
-      "(2,2)"
+      "(4 ; 6)",
+      "(6 ; 8)",
+      "(8 ; 10)",
+      "(2 ; 2)"
     ],
     "answer": 0,
-    "explain": "P = (2,4) + (1/4)(8,8) = (4,6)."
+    "explain": "P = (2 ; 4) + (1/4)(8 ; 8) = (4 ; 6)."
   },
   {
     "id": "GA-19-Q003",
@@ -789,27 +789,27 @@
     "concept": "Point de partage",
     "q": "On considère A(−3 ; 1) et B(9 ; 5). Le point P se situe aux trois quarts du trajet de A vers B. Quelles sont les coordonnées de P ?",
     "options": [
-      "(3,3)",
-      "(6,4)",
-      "(9,5)",
-      "(0,2)"
+      "(3 ; 3)",
+      "(6 ; 4)",
+      "(9 ; 5)",
+      "(0 ; 2)"
     ],
     "answer": 1,
-    "explain": "P = (−3,1) + (3/4)(12,4) = (6,4)."
+    "explain": "P = (−3 ; 1) + (3/4)(12 ; 4) = (6 ; 4)."
   },
   {
     "id": "GA-20-Q001",
     "skill": "GA-20",
     "concept": "Extrémité depuis partage",
-    "q": "Le point P(6 ; 3) est le milieu du segment AB, et A(2 ; 1) est une extrémité. Quelles sont les coordonnées de B ?",
+    "q": "On considère A(2 ; 1) et P(6 ; 3). Le point P se situe aux deux tiers du trajet de A vers B. Quelles sont les coordonnées de B ?",
     "options": [
-      "(8,4)",
-      "(10,5)",
-      "(4,2)",
-      "(12,6)"
+      "(8 ; 4)",
+      "(10 ; 5)",
+      "(4 ; 2)",
+      "(12 ; 6)"
     ],
-    "answer": 1,
-    "explain": "B = 2P − A = (10,5)."
+    "answer": 0,
+    "explain": "B = A + (3/2)(P − A) = (2 ; 1) + (6 ; 3) = (8 ; 4)."
   },
   {
     "id": "GA-20-Q002",
@@ -817,13 +817,13 @@
     "concept": "Extrémité depuis partage",
     "q": "On considère A(0 ; 0) et P(3 ; 2). Le point P se situe au quart du trajet de A vers B. Quelles sont les coordonnées de B ?",
     "options": [
-      "(6,4)",
-      "(9,6)",
-      "(12,8)",
-      "(3,8)"
+      "(6 ; 4)",
+      "(9 ; 6)",
+      "(12 ; 8)",
+      "(3 ; 8)"
     ],
     "answer": 2,
-    "explain": "B = A + 4(P−A) = (12,8)."
+    "explain": "B = A + 4(P−A) = (12 ; 8)."
   },
   {
     "id": "GA-20-Q003",
@@ -831,13 +831,13 @@
     "concept": "Extrémité depuis partage",
     "q": "On considère A(1 ; 2) et P(5 ; 6). Le point P se situe aux deux tiers du trajet de A vers B. Quelles sont les coordonnées de B ?",
     "options": [
-      "(7,8)",
-      "(6,7)",
-      "(9,10)",
-      "(4,4)"
+      "(7 ; 8)",
+      "(6 ; 7)",
+      "(9 ; 10)",
+      "(4 ; 4)"
     ],
     "answer": 0,
-    "explain": "B = A + (3/2)(P−A) = (1,2)+(6,6) = (7,8)."
+    "explain": "B = A + (3/2)(P−A) = (1 ; 2)+(6 ; 6) = (7 ; 8)."
   },
   {
     "id": "GA-21-Q001",
@@ -893,7 +893,7 @@
       "y = (2/3)x"
     ],
     "answer": 0,
-    "explain": "Milieu BC = (2,3); pente depuis A = 3/2."
+    "explain": "Milieu BC = (2 ; 3); pente depuis A = 3/2."
   },
   {
     "id": "GA-22-Q002",
@@ -907,7 +907,7 @@
       "y = 2x"
     ],
     "answer": 0,
-    "explain": "Milieu BC = (3,2), donc pente 2/3."
+    "explain": "Milieu BC = (3 ; 2), donc pente 2/3."
   },
   {
     "id": "GA-22-Q003",
@@ -921,7 +921,7 @@
       "y = 2x − 1"
     ],
     "answer": 0,
-    "explain": "Milieu BC = (3,3). Droite par (1,1) et (3,3) : y = x."
+    "explain": "Milieu BC = (3 ; 3). Droite par (1 ; 1) et (3 ; 3) : y = x."
   },
   {
     "id": "GA-23-Q001",
@@ -935,7 +935,7 @@
       "x = 2"
     ],
     "answer": 3,
-    "explain": "Milieu (2,0), médiatrice verticale."
+    "explain": "Milieu (2 ; 0), médiatrice verticale."
   },
   {
     "id": "GA-23-Q002",
@@ -949,7 +949,7 @@
       "y = 6"
     ],
     "answer": 1,
-    "explain": "Milieu (2,3), médiatrice horizontale."
+    "explain": "Milieu (2 ; 3), médiatrice horizontale."
   },
   {
     "id": "GA-23-Q003",
@@ -963,7 +963,7 @@
       "y = x"
     ],
     "answer": 1,
-    "explain": "Milieu (1,1), pente du segment 1, donc médiatrice de pente −1 : y = −x + 2."
+    "explain": "Milieu (1 ; 1), pente du segment 1, donc médiatrice de pente −1 : y = −x + 2."
   },
   {
     "id": "GA-24-Q001",
@@ -1005,7 +1005,7 @@
       "x = 0"
     ],
     "answer": 1,
-    "explain": "AB pente 1, hauteur pente −1 par (0,4)."
+    "explain": "AB pente 1, hauteur pente −1 par (0 ; 4)."
   },
   {
     "id": "GA-25-Q001",
@@ -1019,7 +1019,7 @@
       "√89"
     ],
     "answer": 2,
-    "explain": "Milieu AB = (3,0); distance à C = √(3²+8²) = √73."
+    "explain": "Milieu AB = (3 ; 0); distance à C = √(3²+8²) = √73."
   },
   {
     "id": "GA-25-Q002",
@@ -1033,7 +1033,7 @@
       "7"
     ],
     "answer": 1,
-    "explain": "Milieu AB = (4,0); distance à C = √(4²+3²) = 5."
+    "explain": "Milieu AB = (4 ; 0); distance à C = √(4²+3²) = 5."
   },
   {
     "id": "GA-25-Q003",
@@ -1047,6 +1047,6 @@
       "√136"
     ],
     "answer": 0,
-    "explain": "Milieu AB = (0,5); distance à C = √(6²+5²) = √61."
+    "explain": "Milieu AB = (0 ; 5); distance à C = √(6²+5²) = √61."
   }
 ]
