@@ -1,31 +1,17 @@
-# Exerciseur de mathématiques CST : prototype autonome
+# Exerciseur CST 4 · Chapitre 1 · Géométrie analytique
 
-## Démarrer
+Cette version contient les **75 questions originales GA-01 à GA-25**. Seuls les énoncés ont été reformulés. Les choix, bonnes réponses et explications sont inchangés.
 
-1. Décompresser le ZIP.
-2. Ouvrir un terminal dans le dossier `exerciseur-cst`.
-3. Lancer `python -m http.server 8000` (ou `python3 -m http.server 8000`).
-4. Ouvrir `http://localhost:8000` dans le navigateur.
+## Installation sur GitHub Pages
 
-Pour GitHub Pages, déposer le contenu du dossier à la racine du dépôt, puis activer Pages dans les paramètres du dépôt (branche principale, dossier racine).
+Décompresser le ZIP, puis déposer **tous les fichiers et le dossier `data`** à la racine du dépôt GitHub. Vérifier que `index.html` est à la racine et `data/chapitre-01.json` existe. Dans Settings > Pages, choisir main et / (root). Ne pas mélanger avec les fichiers d'une ancienne version.
 
-## Fonctionnement
+Le fichier JSON est chargé par le navigateur : ouvrir simplement `index.html` en double-cliquant ne fonctionne pas toujours. Utiliser l'adresse GitHub Pages.
 
-- Banque de **75 questions de démonstration**, réparties sur 5 compétences de fonctions affines. Ce ne sont **pas** les questions de votre ancien prototype ni une banque validée pour l'examen ministériel.
-- Évaluation complète de 15 questions, 3 par compétence.
-- Entraînement ciblé de 3 questions par compétence non maîtrisée provisoirement.
-- Priorité aux questions inédites, puis aux moins utilisées.
-- Bilan et historique enregistrés localement dans `localStorage` pour chaque identifiant saisi.
-- Les corrections sont montrées après chaque réponse.
+## Règles
 
-## Personnalisation
-
-Le fichier `data/chapitre-01.json` contient les champs `id`, `chapitre`, `competence`, `difficulte` (1 à 3), `question`, `choix` (4 propositions), `reponse` (index de 0 à 3), `explication`.
-Pour remplacer la banque, exporter les données Excel vers ce format JSON en conservant les identifiants stables. L'application fournie ne convertit pas automatiquement Excel.
-
-## Limites importantes
-
-- Prototype **monochapitre**. Le moteur est séparé en `selection.js`, `diagnostic.js` et `progression.js` pour préparer l'ajout des autres chapitres.
-- Les résultats sont propres à un navigateur et ne sont pas synchronisés. Un identifiant saisi n'est **pas** une authentification : ne pas utiliser pour stocker des données personnelles d'élèves en production.
-- Les réponses correctes sont dans le JSON public, donc ce prototype convient à l'entraînement, **pas à une évaluation sécurisée**.
-- Les règles de maîtrise sont indicatives; le diagnostic utilise les trois dernières réponses de chaque compétence. La confirmation nécessite deux groupes de trois bonnes réponses avec au moins une question de niveau 2 ou 3 dans chacun et six questions distinctes.
+- Évaluation : 25 questions, une par compétence.
+- Rotation : questions les moins présentées en priorité.
+- Entraînement ciblé : 2 questions par compétence dont la dernière réponse est incorrecte.
+- Historique local dans le navigateur sous un pseudonyme. Aucune authentification, aucune synchronisation.
+- Ce prototype n'est pas une évaluation sécurisée et GitHub Pages est public. Ne pas utiliser de données personnelles.
