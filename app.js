@@ -33,6 +33,17 @@
     $('bar').max = items.length;
     $('bar').value = index;
     $('skill').textContent = `${q.skill} · ${q.concept}`;
+        const diagram = $('diagram');
+    if (diagram) {
+      if (q.image) {
+        diagram.src = q.image;
+        diagram.alt = q.imageAlt || `Graphique pour ${q.id}`;
+        diagram.hidden = false;
+      } else {
+        diagram.removeAttribute('src');
+        diagram.hidden = true;
+      }
+    }
     $('question').textContent = q.q;
     $('choices').replaceChildren();
 

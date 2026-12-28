@@ -137,7 +137,9 @@
       "−1/2"
     ],
     "answer": 0,
-    "explain": "m = (−4−2)/(3−0) = −2."
+    "explain": "m = (−4−2)/(3−0) = −2.",
+    "image": "assets/img/ga-04-q001.svg",
+    "imageAlt": "Plan cartésien avec droite passant par (0 ; 2) et (3 ; −4)"
   },
   {
     "id": "GA-04-Q002",
@@ -151,7 +153,9 @@
       "4"
     ],
     "answer": 0,
-    "explain": "m = (3−1)/(2−(−2)) = 2/4."
+    "explain": "m = (3−1)/(2−(−2)) = 2/4.",
+    "image": "assets/img/ga-04-q002.svg",
+    "imageAlt": "Plan cartésien avec droite passant par (−2 ; 1) et (2 ; 3)"
   },
   {
     "id": "GA-04-Q003",
@@ -165,7 +169,9 @@
       "indéfinie"
     ],
     "answer": 2,
-    "explain": "Les ordonnées sont égales : Δy = 0, donc m = 0."
+    "explain": "Les ordonnées sont égales : Δy = 0, donc m = 0.",
+    "image": "assets/img/ga-04-q003.svg",
+    "imageAlt": "Plan cartésien avec droite horizontale passant par (1 ; 5) et (4 ; 5)"
   },
   {
     "id": "GA-05-Q001",
