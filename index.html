@@ -1,66 +1,105 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>CST 4 · Géométrie analytique</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CST4 — Géométrie analytique</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main>
-    <header>
-      <small>MATHÉMATIQUES · SECONDAIRE 4 · CST</small>
-      <h1>Exerciseur diagnostique</h1>
-      <p>Chapitre 1 · Géométrie analytique</p>
-    </header>
-
-    <section id="start" class="card">
-      <h2>Choisir un parcours</h2>
-      <p>75 questions originales · 25 compétences · 25 questions par quiz.</p>
-      <label for="student">Pseudonyme local (pas de vrai nom)</label>
-      <input id="student" value="demo" maxlength="40">
-      <div class="actions">
-        <button id="full">Commencer le quiz</button>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">CST4 · Ch. 1</span>
+        <h1>Géométrie analytique</h1>
       </div>
-      <p id="notice" role="status"></p>
+      <div class="topbar-actions">
+        <button id="homeTop" class="btn-ghost" hidden>← Accueil</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ÉCRAN D'ACCUEIL -->
+    <section id="intro" class="card intro-card">
+      <h2>Bienvenue dans l’exerciseur</h2>
+      <p class="lead">
+        Choisis un mode d’entraînement : un <strong>quiz de notions</strong> ou la
+        <strong>banque de 15 problèmes complexes</strong> avec représentations graphiques et démarches détaillées.
+      </p>
+
+      <div class="home-actions">
+        <button id="full" class="btn-primary">Commencer le quiz</button>
+        <button id="btn-problemes" class="btn-secondary">Problèmes</button>
+      </div>
+
+      <div class="home-meta">
+        <div class="meta-box">
+          <strong>Quiz de notions</strong>
+          <span>Questions variées par compétence avec diagnostic et entraînement ciblé.</span>
+        </div>
+        <div class="meta-box">
+          <strong>Problèmes (15)</strong>
+          <span>GA-PB-01 à GA-PB-15 issus de la banque CST4, avec graphiques, rétroaction immédiate et démarche sur demande.</span>
+        </div>
+      </div>
     </section>
 
+    <!-- ÉCRAN DE QUIZ / PROBLÈMES -->
     <section id="quiz" class="card" hidden>
-      <div class="row">
-        <strong id="mode"></strong>
-        <strong id="counter"></strong>
+      <div class="quiz-header">
+        <div class="quiz-meta">
+          <span id="modeBadge" class="badge badge-mode">Quiz</span>
+          <span id="skillBadge" class="badge badge-soft">—</span>
+          <span id="levelBadge" class="badge badge-soft" hidden>—</span>
+        </div>
+        <div class="progress-text" id="progressText">Question 1 / 1</div>
       </div>
-      <progress id="bar" value="0" max="25"></progress>
-      <p id="skill" class="pill"></p>
-      <img id="diagram" hidden alt="">
-      <h2 id="question"></h2>
-      <fieldset id="choices">
-        <legend>Choisis une réponse</legend>
-      </fieldset>
-      <p id="feedback" role="status"></p>
-      <div class="actions">
-        <button id="next">Valider</button>
-        <button id="cancel" type="button" class="secondary">Retour à l'accueil</button>
+
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <div id="questionArea" class="question-area">
+        <h2 id="questionTitle" class="question-title"></h2>
+        <div id="imageWrap" class="image-wrap" hidden>
+          <img id="questionImage" src="" alt="" />
+        </div>
+        <div id="options" class="options"></div>
+      </div>
+
+      <div id="feedback" class="feedback" hidden>
+        <div id="feedbackTitle" class="feedback-title"></div>
+        <div id="solutionToggleWrap" class="solution-toggle-wrap" hidden>
+          <button id="toggleSolutionBtn" class="btn-outline" type="button">
+            Voir la démarche de la solution
+          </button>
+        </div>
+        <div id="explanation" class="explanation" hidden></div>
+      </div>
+
+      <div class="quiz-footer">
+        <button id="homeBtn" class="btn-ghost" type="button">← Retour à l’accueil</button>
+        <button id="nextBtn" class="btn-primary" type="button" hidden>Question suivante →</button>
       </div>
     </section>
 
+    <!-- ÉCRAN DE BILAN -->
     <section id="results" class="card" hidden>
-      <h2>Bilan</h2>
-      <p id="score" class="score"></p>
-      <p>Une seule réponse correcte ne prouve pas la maîtrise définitive d'une compétence.</p>
-      <h3>Notions à travailler</h3>
-      <div id="diagnostics"></div>
-      <h3>Corrections</h3>
-      <div id="reviews"></div>
-      <div class="actions">
-        <button id="again">Commencer un nouveau quiz</button>
-        <button id="practice" class="secondary" hidden>Entraînement ciblé</button>
-        <button id="home">Accueil</button>
+      <div class="results-header">
+        <span id="resultsModeBadge" class="badge badge-mode">Bilan</span>
+        <h2 id="scoreText">Score : 0 / 0</h2>
+        <p id="resultsSub" class="lead"></p>
       </div>
-      <p id="resultnotice" role="status"></p>
-    </section>
 
-    <footer>Prototype local · Aucun compte élève · Ne pas saisir de données personnelles</footer>
+      <div id="diagnostic" class="diagnostic"></div>
+
+      <div class="results-actions">
+        <button id="targeted" class="btn-secondary" hidden>Entraînement ciblé</button>
+        <button id="retry" class="btn-primary" type="button">Recommencer</button>
+        <button id="homeResults" class="btn-ghost" type="button">← Retour à l’accueil</button>
+      </div>
+    </section>
   </main>
 
   <script src="selection.js"></script>

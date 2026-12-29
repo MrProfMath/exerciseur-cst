@@ -1,0 +1,257 @@
+[
+  {
+    "id": "GA-PB-01",
+    "skill": "GA-14",
+    "level": "Intermédiaire",
+    "concept": "Droites perpendiculaires et ordonnée à l’origine",
+    "q": "Dans le plan cartésien ci-contre, les droites d_1 et d_2 sont perpendiculaires et se rencontrent sur l'axe des ordonnées. Sachant que la droite d_1 a pour équation y = 2x + 4, détermine l'équation de la droite d_2 sous forme fonctionnelle.",
+    "options": [
+      "y = -0,5x + 4",
+      "y = 0,5x + 4",
+      "y = -2x + 4",
+      "y = -0,5x - 4"
+    ],
+    "answer": 0,
+    "explain": "Le point d'intersection sur l'axe des y est (0 ; 4), donc l'ordonnée à l'origine de d2 est b = 4. Comme d1 ⊥ d2 et m1 = 2, la pente de d2 est l'opposé de l'inverse : m2 = -1/2 = -0,5. Ainsi, y = -0,5x + 4.",
+    "image": "assets/problemes/ga-pb-01.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-01"
+  },
+  {
+    "id": "GA-PB-02",
+    "skill": "GA-14",
+    "level": "Intermédiaire",
+    "concept": "Équation d’un côté dans un triangle rectangle",
+    "q": "Le triangle ABC représenté ci-contre est rectangle en B. Le point D(70 ; 30) appartient au côté AB. Détermine l'équation de la droite qui supporte le côté BC.",
+    "options": [
+      "y = 2x − 10",
+      "y = −0,5x + 115",
+      "y = 2x + 10",
+      "y = 0,5x + 65"
+    ],
+    "answer": 0,
+    "explain": "Pente de AB (à l'aide de A et D) : m(AB) = (30 − 20)/(70 − 90) = −10/20 = −0,5. Comme BC ⊥ AB, la pente de BC est m(BC) = 2. Avec C(50 ; 90) : 90 = 2(50) + b ⇒ b = −10. Donc y = 2x − 10.",
+    "image": "assets/problemes/ga-pb-02.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-02"
+  },
+  {
+    "id": "GA-PB-03",
+    "skill": "GA-24",
+    "level": "Avancé",
+    "concept": "Longueur d’une hauteur dans un triangle",
+    "q": "Dans le triangle ABC de sommets A(−1 ; 4), B(−4 ; −2) et C(4 ; 2), le segment AH est la hauteur issue du sommet A. Quelle est la longueur du segment AH (au centième près) ?",
+    "options": [
+      "4,02 u",
+      "3,60 u",
+      "4,47 u",
+      "3,24 u"
+    ],
+    "answer": 0,
+    "explain": "Équation de BC : m(BC) = 4/8 = 0,5 et b = 0 ⇒ y = 0,5x. Hauteur AH : m(AH) = −2, passe par A(−1 ; 4) ⇒ y = −2x + 2. Intersection H : 0,5x = −2x + 2 ⇒ x = 0,8 et y = 0,4. Longueur AH = √((0,8−(−1))² + (0,4−4)²) = √(1,8² + (−3,6)²) = √16,2 ≈ 4,02 u.",
+    "image": "assets/problemes/ga-pb-03.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-03"
+  },
+  {
+    "id": "GA-PB-04",
+    "skill": "GA-25",
+    "level": "Avancé",
+    "concept": "Pied d’une hauteur (intersection de deux droites)",
+    "q": "Dans le triangle ABC ci-contre, A(1 ; 5), B(0 ; 0) et C(6 ; 3). Le segment AD est la hauteur issue du sommet A. Quelles sont les coordonnées exactes du point D ?",
+    "options": [
+      "(2,8 ; 1,4)",
+      "(2,5 ; 1,25)",
+      "(3 ; 1,5)",
+      "(2,4 ; 1,2)"
+    ],
+    "answer": 0,
+    "explain": "Équation de BC : m = 3/6 = 0,5 et b = 0, donc y = 0,5x. La hauteur AD a pour pente −2 et passe par A(1 ; 5), donc y = −2x + 7. Au point D : 0,5x = −2x + 7 ⇒ 2,5x = 7 ⇒ x = 2,8 et y = 0,5(2,8) = 1,4.",
+    "image": "assets/problemes/ga-pb-04.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-04"
+  },
+  {
+    "id": "GA-PB-05",
+    "skill": "GA-25",
+    "level": "Intermédiaire",
+    "concept": "Point milieu et distance entre deux points",
+    "q": "Le plan ci-contre (en mètres) montre l'emplacement de trois bornes de mesure A, C et E reliées par deux câbles souterrains AC et CE dans un parc scientifique. Un technicien doit tirer un câble de liaison entre les points B et D, respectivement situés au milieu des câbles AC et CE. Quelle sera la longueur de ce câble BD (au centième près) ?",
+    "options": [
+      "6,32 m",
+      "12,65 m",
+      "7,21 m",
+      "4,47 m"
+    ],
+    "answer": 0,
+    "explain": "B = milieu(AC) = ((−2+6)/2 ; (4+8)/2) = (2 ; 6). D = milieu(CE) = ((6+10)/2 ; (8+0)/2) = (8 ; 4). Distance BD = √((8−2)² + (4−6)²) = √(36 + 4) = √40 ≈ 6,32 m.",
+    "image": "assets/problemes/ga-pb-05.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-05"
+  },
+  {
+    "id": "GA-PB-06",
+    "skill": "GA-25",
+    "level": "Avancé",
+    "concept": "Distance entre deux droites parallèles (raccord perpendiculaire)",
+    "q": "Le graphique ci-contre (en mètres) représente deux canalisations d'irrigation parallèles ainsi qu'un conduit de raccord rectiligne partant du point A(20 ; 40) et rejoignant perpendiculairement la canalisation 2. Quelle est la longueur de ce conduit (au centième près) ?",
+    "options": [
+      "26,83 m",
+      "30,00 m",
+      "24,00 m",
+      "18,97 m"
+    ],
+    "answer": 0,
+    "explain": "Pente de la canalisation 2 : m = (40−10)/(80−20) = 0,5 ⇒ y = 0,5x. Le conduit est perpendiculaire : m = −2 et passe par A(20 ; 40) ⇒ y = −2x + 80. Intersection : 0,5x = −2x + 80 ⇒ x = 32, y = 16. Longueur = √((32−20)² + (16−40)²) = √720 ≈ 26,83 m.",
+    "image": "assets/problemes/ga-pb-06.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-06"
+  },
+  {
+    "id": "GA-PB-07",
+    "skill": "GA-25",
+    "level": "Avancé",
+    "concept": "Droites perpendiculaires, abscisse et ordonnée à l’origine",
+    "q": "Dans le plan cartésien ci-contre, les segments EF et GH sont perpendiculaires au point F(6 ; 8). Le point G est situé sur l'axe des y et le point H est situé sur l'axe des x. Quelle est la longueur du segment GH (au centième près) ?",
+    "options": [
+      "22,36 u",
+      "30,00 u",
+      "14,14 u",
+      "20,00 u"
+    ],
+    "answer": 0,
+    "explain": "Pente de EF : m = (8−6)/(6−2) = 0,5. Comme GH ⊥ EF, m(GH) = −2. Équation de GH par F(6 ; 8) : y = −2x + 20. Donc G(0 ; 20) et H(10 ; 0). Longueur GH = √(10² + 20²) = √500 ≈ 22,36 u.",
+    "image": "assets/problemes/ga-pb-07.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-07"
+  },
+  {
+    "id": "GA-PB-08",
+    "skill": "GA-25",
+    "level": "Avancé",
+    "concept": "Aire d’un triangle dans le plan cartésien",
+    "q": "Le triangle ABC représenté dans le plan cartésien ci-contre a pour sommets A(0 ; 10), B(20 ; 30) et C(30 ; 0). Quelle est l'aire de ce triangle ?",
+    "options": [
+      "400 u²",
+      "800 u²",
+      "350 u²",
+      "450 u²"
+    ],
+    "answer": 0,
+    "explain": "Méthode de la boîte englobante (carré 30×30 = 900 u²) moins les 3 triangles rectangles extérieurs : (20×20)/2 + (10×30)/2 + (30×10)/2 = 200 + 150 + 150 = 500 u². Donc Aire(ABC) = 900 − 500 = 400 u².",
+    "image": "assets/problemes/ga-pb-08.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-08"
+  },
+  {
+    "id": "GA-PB-09",
+    "skill": "GA-23",
+    "level": "Intermédiaire",
+    "concept": "Équation de la médiatrice (modélisation)",
+    "q": "Une municipalité souhaite installer un lampadaire à égale distance de deux entrées de parc situées en A(0 ; 2) et B(6 ; 8). L'emplacement doit se trouver sur la médiatrice du segment AB. Quelle est l'équation de cette médiatrice ?",
+    "options": [
+      "y = −x + 8",
+      "y = x + 2",
+      "y = −x + 5",
+      "y = x + 8"
+    ],
+    "answer": 0,
+    "explain": "Milieu M = (3 ; 5). Pente de AB : (8−2)/(6−0) = 1. La médiatrice a donc une pente m = −1 et passe par M(3 ; 5) : 5 = −1(3) + b ⇒ b = 8. Ainsi, y = −x + 8.",
+    "image": "assets/problemes/ga-pb-09.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-09"
+  },
+  {
+    "id": "GA-PB-10",
+    "skill": "GA-19",
+    "level": "Avancé",
+    "concept": "Point de partage et droite perpendiculaire",
+    "q": "Le point P est situé aux 2/5 du segment reliant A(2 ; 3) à B(12 ; 8). Détermine l'équation de la droite d qui est perpendiculaire au segment AB et qui passe par le point P.",
+    "options": [
+      "y = −2x + 17",
+      "y = 0,5x + 2",
+      "y = −2x + 15",
+      "y = 2x − 7"
+    ],
+    "answer": 0,
+    "explain": "Point de partage P : Δx = 10, Δy = 5 ⇒ P = (2 + 2/5×10 ; 3 + 2/5×5) = (6 ; 5). Pente de AB : m(AB) = 5/10 = 0,5. La droite d perpendiculaire a pour pente m = −2. Par P(6 ; 5) : 5 = −2(6) + b ⇒ b = 17. Donc y = −2x + 17.",
+    "image": "assets/problemes/ga-pb-10.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-10"
+  },
+  {
+    "id": "GA-PB-11",
+    "skill": "GA-12",
+    "level": "Avancé",
+    "concept": "Nature d’un quadrilatère à l’aide des pentes",
+    "q": "Le quadrilatère ABCD ci-contre a pour sommets A(1 ; 2), B(5 ; 4), C(3 ; 8) et D(−1 ; 6). Quelle est la nature exacte de ce quadrilatère ?",
+    "options": [
+      "Un carré",
+      "Un rectangle non carré",
+      "Un losange non carré",
+      "Un parallélogramme quelconque"
+    ],
+    "answer": 0,
+    "explain": "Pentes : m(AB) = m(CD) = 0,5 et m(BC) = m(DA) = −2, donc 4 angles droits (rectangle). Longueurs : d(AB) = √(4²+2²) = √20 et d(BC) = √((−2)²+4²) = √20. Deux côtés consécutifs sont égaux : c'est un carré.",
+    "image": "assets/problemes/ga-pb-11.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-11"
+  },
+  {
+    "id": "GA-PB-12",
+    "skill": "GA-22",
+    "level": "Intermédiaire",
+    "concept": "Longueur d’une médiane",
+    "q": "Dans le triangle ABC ci-contre, A(0 ; 0), B(8 ; 2) et C(2 ; 10). Quelle est la longueur de la médiane AM issue du sommet A (au centième près) ?",
+    "options": [
+      "7,81 u",
+      "8,25 u",
+      "6,40 u",
+      "10,00 u"
+    ],
+    "answer": 0,
+    "explain": "M est le milieu de BC : M = ((8+2)/2 ; (2+10)/2) = (5 ; 6). Distance AM = √(5² + 6²) = √(25 + 36) = √61 ≈ 7,81 u.",
+    "image": "assets/problemes/ga-pb-12.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-12"
+  },
+  {
+    "id": "GA-PB-13",
+    "skill": "GA-15",
+    "level": "Intermédiaire",
+    "concept": "Alignement de points (recherche d’une coordonnée)",
+    "q": "Trois balises A(−2 ; 1), B(2 ; 3) et C(x ; 5) doivent être parfaitement alignées en ligne droite. Quelle valeur faut-il donner à l'abscisse x de la balise C ?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "explain": "Pente de AB : m(AB) = (3−1)/(2−(−2)) = 2/4 = 0,5. Pour que C soit aligné, m(BC) = 0,5 : (5−3)/(x−2) = 0,5 ⇒ 2/(x−2) = 0,5 ⇒ x − 2 = 4 ⇒ x = 6.",
+    "image": "assets/problemes/ga-pb-13.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-13"
+  },
+  {
+    "id": "GA-PB-14",
+    "skill": "GA-20",
+    "level": "Avancé",
+    "concept": "Extrémité d’un segment et distance entre deux points",
+    "q": "Le point P(4 ; 7) est situé aux 3/4 du segment reliant A(1 ; 1) à B. Un troisième point est situé en C(11 ; 1). Quelle est la longueur exacte du segment BC ?",
+    "options": [
+      "10 u",
+      "8 u",
+      "9,43 u",
+      "12 u"
+    ],
+    "answer": 0,
+    "explain": "De A(1 ; 1) à P(4 ; 7) (les 3/4 du trajet) : Δx = 3 et Δy = 6. Donc 1/4 = (1 ; 2). Ainsi B = (4+1 ; 7+2) = (5 ; 9). Distance BC = √((11−5)² + (1−9)²) = √(6² + (−8)²) = √(36 + 64) = √100 = 10 u.",
+    "image": "assets/problemes/ga-pb-14.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-14"
+  },
+  {
+    "id": "GA-PB-15",
+    "skill": "GA-25",
+    "level": "Avancé",
+    "concept": "Triangle rectangle, aire et hauteur relative à l’hypoténuse",
+    "q": "Le triangle ABC ci-contre a pour sommets A(0 ; 0), B(3 ; 4) et C(11 ; −2). Il est rectangle en B. En calculant d'abord son aire, détermine la mesure de la hauteur BH relative à l'hypoténuse AC (au centième près).",
+    "options": [
+      "4,47 u",
+      "5,00 u",
+      "3,85 u",
+      "6,12 u"
+    ],
+    "answer": 0,
+    "explain": "AB = √(3²+4²) = 5 u et BC = √(8²+(−6)²) = 10 u. Aire(ABC) = (5 × 10)/2 = 25 u². Hypoténuse AC = √(11²+(−2)²) = √125 ≈ 11,18 u. Comme Aire = (AC × BH)/2, on a BH = (2 × 25) / √125 = 50 / √125 ≈ 4,47 u.",
+    "image": "assets/problemes/ga-pb-15.png",
+    "imageAlt": "Représentation graphique pour le problème GA-PB-15"
+  }
+]

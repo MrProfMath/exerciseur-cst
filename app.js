@@ -1,186 +1,272 @@
 (() => {
-  'use strict';
-  const $ = id => document.getElementById(id);
-  let bank = [], items = [], index = 0, answers = [], student = 'demo', mode = 'full', validated = false;
+  const $ = (id) => document.getElementById(id);
 
-  const show = id => ['start', 'quiz', 'results'].forEach(x => { $(x).hidden = x !== id; });
+  const screens = {
+    intro: $('intro'),
+    quiz: $('quiz'),
+    results: $('results'),
+  };
 
-  function start(m) {
-    student = $('student').value.trim() || 'demo';
-    mode = m;
-    const h = CSTprogress.read(student);
-    items = m === 'full' ? CSTselect.full(bank, h) : CSTselect.target(bank, h);
+  let quizBank = [];
+  let problemsBank = [];
+  let currentMode = 'quiz'; // 'quiz' | 'problemes' | 'targeted'
+  let session = [];
+  let idx = 0;
+  let score = 0;
+  let errors = [];
 
-    if (!items.length) {
-      const msg = 'Aucune compétence à retravailler pour le moment. Clique sur « Commencer le quiz ».';
-      $('notice').textContent = msg;
-      $('resultnotice').textContent = msg;
-      $('practice').hidden = true;
-      show('start');
+  function showScreen(name) {
+    Object.entries(screens).forEach(([k, el]) => {
+      if (el) el.hidden = k !== name;
+    });
+    const homeTop = $('homeTop');
+    if (homeTop) homeTop.hidden = name === 'intro';
+  }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  // Shuffle options while preserving the correct answer index
+  function shuffleQuestionOptions(item) {
+    const opts = Array.isArray(item.options) ? item.options : [];
+    const correctVal = opts[item.answer];
+    const indexed = opts.map((text, i) => ({ text, isCorrect: i === item.answer }));
+    const shuffled = shuffle(indexed);
+    const newAnswer = shuffled.findIndex((o) => o.isCorrect);
+    return {
+      ...item,
+      options: shuffled.map((o) => o.text),
+      answer: newAnswer >= 0 ? newAnswer : 0,
+      _correctText: correctVal,
+    };
+  }
+
+  async function loadBanks() {
+    if (!quizBank.length) {
+      const r1 = await fetch('data/chapitre-01.json', { cache: 'no-store' });
+      if (r1.ok) {
+        const raw = await r1.json();
+        quizBank = Array.isArray(raw) ? raw : (raw.questions || []);
+      }
+    }
+    if (!problemsBank.length) {
+      const r2 = await fetch('data/problemes.json', { cache: 'no-store' });
+      if (r2.ok) {
+        problemsBank = await r2.json();
+      }
+    }
+  }
+
+  function goHome() {
+    showScreen('intro');
+  }
+
+  async function startSession(mode) {
+    await loadBanks();
+    currentMode = mode;
+    idx = 0;
+    score = 0;
+
+    if (mode === 'problemes') {
+      session = problemsBank.map(shuffleQuestionOptions);
+      errors = [];
+    } else if (mode === 'targeted') {
+      session = errors.map(shuffleQuestionOptions);
+      errors = [];
+    } else {
+      session = shuffle(quizBank).map(shuffleQuestionOptions);
+      errors = [];
+    }
+
+    if (!session.length) {
+      alert("Aucune question trouvée pour ce mode. Vérifie le dossier data/ sur GitHub.");
       return;
     }
 
-    answers = [];
-    index = 0;
-    show('quiz');
-    $('mode').textContent = m === 'full' ? 'Quiz complet' : 'Entraînement ciblé';
-    render();
+    showScreen('quiz');
+    renderQuestion();
   }
 
-  function render() {
-    validated = false;
-    const q = items[index];
-    $('counter').textContent = `${index + 1} / ${items.length}`;
-    $('bar').max = items.length;
-    $('bar').value = index;
-    $('skill').textContent = `${q.skill} · ${q.concept}`;
+  function renderQuestion() {
+    const q = session[idx];
+    const total = session.length;
 
-    const diagram = $('diagram');
-    if (diagram) {
-      if (q.image) {
-        diagram.src = q.image;
-        diagram.alt = q.imageAlt || `Graphique pour ${q.id}`;
-        diagram.hidden = false;
-      } else {
-        diagram.removeAttribute('src');
-        diagram.hidden = true;
-      }
-    }
+    $('modeBadge').textContent =
+      currentMode === 'problemes'
+        ? 'Problèmes'
+        : currentMode === 'targeted'
+        ? 'Entraînement ciblé'
+        : 'Quiz de notions';
 
-    $('question').textContent = q.q;
-    $('choices').replaceChildren();
-    const legend = document.createElement('legend');
-    legend.textContent = 'Choisis une réponse';
-    $('choices').append(legend);
-
-    q.options.forEach((s, i) => {
-      const l = document.createElement('label');
-      const r = document.createElement('input');
-      l.className = 'choice';
-      r.type = 'radio';
-      r.name = 'choice';
-      r.value = i;
-      l.append(r, document.createTextNode(' ' + 'ABCD'[i] + ') ' + s));
-      $('choices').append(l);
-    });
-
-    $('feedback').className = '';
-    $('feedback').textContent = '';
-    $('next').textContent = 'Valider';
-  }
-
-  function next() {
-    if (!validated) {
-      const r = document.querySelector('input[name="choice"]:checked');
-      if (!r) {
-        $('feedback').className = 'weak';
-        $('feedback').textContent = 'Choisis une réponse.';
-        return;
-      }
-      const q = items[index];
-      const choice = Number(r.value);
-      const correct = choice === q.answer;
-      answers.push({ q, choice, correct });
-      validated = true;
-      document.querySelectorAll('input[name="choice"]').forEach(x => { x.disabled = true; });
-
-      // Affichage immédiat du résultat et du corrigé dans tous les modes
-      $('feedback').className = correct ? 'good' : 'weak';
-      const goodLetter = 'ABCD'[q.answer];
-      const goodText = q.options[q.answer];
-      if (correct) {
-        $('feedback').textContent = `Bonne réponse ! (${goodLetter}) ${goodText}. ${q.explain}`;
-      } else {
-        $('feedback').textContent = `Incorrect. La bonne réponse est : ${goodLetter}) ${goodText}. ${q.explain}`;
-      }
-
-      $('next').textContent = index === items.length - 1 ? 'Voir le bilan' : 'Question suivante';
-      return;
-    }
-
-    index++;
-    if (index < items.length) {
-      render();
+    $('skillBadge').textContent = q.skill || (q.id || 'GA');
+    const levelBadge = $('levelBadge');
+    if (q.level) {
+      levelBadge.textContent = q.level;
+      levelBadge.hidden = false;
     } else {
-      finish();
+      levelBadge.hidden = true;
     }
-  }
 
-  function finish() {
-    const h = CSTprogress.read(student);
-    h.push(...answers.map(a => ({
-      id: a.q.id,
-      skill: a.q.skill,
-      correct: a.correct,
-      date: new Date().toISOString()
-    })));
-    const saved = CSTprogress.save(student, h);
+    $('progressText').textContent = `Question ${idx + 1} / ${total}`;
+    $('progressBar').style.width = `${Math.round(((idx) / total) * 100)}%`;
 
-    show('results');
-    const score = answers.filter(a => a.correct).length;
-    $('score').textContent = `${score} / ${answers.length}`;
+    $('questionTitle').textContent = q.q || q.question || '';
 
-    // Liste des notions à travailler
-    $('diagnostics').replaceChildren();
-    const diag = CSTdiagnostic(answers);
-    const toWork = diag.filter(d => !d.correct);
-    if (!toWork.length) {
-      const p = document.createElement('p');
-      p.className = 'good';
-      p.textContent = 'Bravo ! Aucune notion à retravailler dans cette série.';
-      $('diagnostics').append(p);
+    // Image
+    const imageWrap = $('imageWrap');
+    const imgEl = $('questionImage');
+    const imgSrc = q.image || q.img || '';
+    if (imgSrc) {
+      imgEl.src = imgSrc;
+      imgEl.alt = q.imageAlt || `Figure pour ${q.id || 'la question'}`;
+      imageWrap.hidden = false;
     } else {
-      toWork.forEach(d => {
-        const p = document.createElement('p');
-        p.className = 'weak';
-        const detail = d.total > 1 ? ` (${d.ok}/${d.total})` : '';
-        p.textContent = `${d.skill} · ${d.concept}${detail} : À retravailler`;
-        $('diagnostics').append(p);
-      });
+      imgEl.src = '';
+      imageWrap.hidden = true;
     }
 
-    // Afficher le bouton "Entraînement ciblé" uniquement après la fin du quiz s'il y a des erreurs
-    const hasErrorsNow = CSTselect.target(bank, h).length > 0;
-    $('practice').hidden = !hasErrorsNow;
-
-    // Corrections détaillées
-    $('reviews').replaceChildren();
-    answers.forEach((a, i) => {
-      const d = document.createElement('div');
-      const p = document.createElement('p');
-      d.className = 'review';
-      const userAnswer = a.choice != null && a.q.options[a.choice] !== undefined ? a.q.options[a.choice] : '—';
-      const goodAnswer = a.q.options[a.q.answer] !== undefined ? a.q.options[a.q.answer] : '—';
-      p.textContent = `${i + 1}. ${a.q.q} Ta réponse : ${userAnswer}. Bonne réponse : ${goodAnswer}. ${a.q.explain}`;
-      d.append(p);
-      $('reviews').append(d);
+    // Options
+    const optionsEl = $('options');
+    optionsEl.innerHTML = '';
+    const letters = ['A', 'B', 'C', 'D', 'E'];
+    (q.options || []).forEach((optText, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'option-btn';
+      btn.innerHTML = `<span class="option-letter">${letters[i] || i + 1}</span><span>${optText}</span>`;
+      btn.addEventListener('click', () => selectAnswer(i));
+      optionsEl.appendChild(btn);
     });
 
-    $('resultnotice').textContent = saved ? 'Choisis ton prochain parcours.' : 'L’historique n’a pas pu être enregistré.';
+    // Reset feedback
+    const fb = $('feedback');
+    fb.hidden = true;
+    fb.className = 'feedback';
+    $('explanation').hidden = true;
+    $('explanation').textContent = '';
+    $('solutionToggleWrap').hidden = true;
+    $('toggleSolutionBtn').textContent = 'Voir la démarche de la solution';
+    $('nextBtn').hidden = true;
   }
 
-  function cancelQuiz() {
-    show('start');
+  function selectAnswer(choiceIdx) {
+    const q = session[idx];
+    const buttons = Array.from($('options').querySelectorAll('button'));
+    buttons.forEach((b) => (b.disabled = true));
+
+    const isCorrect = choiceIdx === q.answer;
+    if (buttons[q.answer]) buttons[q.answer].classList.add('correct');
+    if (!isCorrect && buttons[choiceIdx]) buttons[choiceIdx].classList.add('wrong');
+
+    const fb = $('feedback');
+    fb.hidden = false;
+    if (isCorrect) {
+      score += 1;
+      fb.className = 'feedback ok';
+      $('feedbackTitle').textContent = 'Bonne réponse !';
+    } else {
+      errors.push(q);
+      fb.className = 'feedback err';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      $('feedbackTitle').textContent = `Réponse incorrecte. La bonne réponse est ${letters[q.answer] || ''}.`;
+    }
+
+    const expText = q.explain || q.explanation || '';
+    const toggleWrap = $('solutionToggleWrap');
+    const expEl = $('explanation');
+    const toggleBtn = $('toggleSolutionBtn');
+
+    if (expText) {
+      expEl.textContent = expText;
+      expEl.hidden = true;
+      toggleBtn.textContent = 'Voir la démarche de la solution';
+      toggleWrap.hidden = false;
+    } else {
+      toggleWrap.hidden = true;
+      expEl.hidden = true;
+    }
+
+    const nextBtn = $('nextBtn');
+    nextBtn.textContent = idx + 1 < session.length ? 'Question suivante →' : 'Voir le bilan →';
+    nextBtn.hidden = false;
   }
 
-  fetch('data/chapitre-01.json')
-    .then(r => {
-      if (!r.ok) throw Error('Chargement impossible');
-      return r.json();
-    })
-    .then(q => {
-      bank = q;
-      $('notice').textContent = 'Historique enregistré uniquement dans ce navigateur.';
-    })
-    .catch(() => {
-      $('notice').textContent = 'Chargement impossible. Utilise GitHub Pages ou un serveur local.';
-      $('full').disabled = true;
+  function nextQuestion() {
+    if (idx + 1 < session.length) {
+      idx += 1;
+      renderQuestion();
+    } else {
+      renderResults();
+    }
+  }
+
+  function renderResults() {
+    $('progressBar').style.width = '100%';
+    showScreen('results');
+
+    const total = session.length;
+    const pct = total ? Math.round((score / total) * 100) : 0;
+
+    $('resultsModeBadge').textContent =
+      currentMode === 'problemes'
+        ? 'Bilan — Problèmes'
+        : currentMode === 'targeted'
+        ? 'Bilan — Entraînement ciblé'
+        : 'Bilan — Quiz de notions';
+
+    $('scoreText').textContent = `Score : ${score} / ${total} (${pct} %)`;
+    $('resultsSub').textContent =
+      errors.length === 0
+        ? 'Excellent travail ! Tu as répondu correctement à toutes les questions.'
+        : `Tu as ${errors.length} erreur(s) à réviser.`;
+
+    const diag = $('diagnostic');
+    diag.innerHTML = '';
+    const bySkill = {};
+    session.forEach((q) => {
+      const s = q.skill || 'Général';
+      if (!bySkill[s]) bySkill[s] = { total: 0, wrong: 0 };
+      bySkill[s].total += 1;
+    });
+    errors.forEach((q) => {
+      const s = q.skill || 'Général';
+      bySkill[s].wrong += 1;
     });
 
-  $('full').onclick = () => start('full');
-  $('next').onclick = next;
-  $('cancel').onclick = cancelQuiz;
-  $('again').onclick = () => start('full');
-  $('practice').onclick = () => start('target');
-  $('home').onclick = () => show('start');
+    Object.entries(bySkill).forEach(([skill, st]) => {
+      const ok = st.total - st.wrong;
+      const div = document.createElement('div');
+      div.className = 'diag-item';
+      div.innerHTML = `<strong>${skill}</strong><span>${ok} / ${st.total} réussi(s)</span>`;
+      diag.appendChild(div);
+    });
+
+    $('targeted').hidden = errors.length === 0;
+  }
+
+  // Event bindings
+  $('full').addEventListener('click', () => startSession('quiz'));
+  $('btn-problemes').addEventListener('click', () => startSession('problemes'));
+  $('nextBtn').addEventListener('click', nextQuestion);
+  $('homeBtn').addEventListener('click', goHome);
+  $('homeTop').addEventListener('click', goHome);
+  $('homeResults').addEventListener('click', goHome);
+  $('retry').addEventListener('click', () => startSession(currentMode === 'targeted' ? 'quiz' : currentMode));
+  $('targeted').addEventListener('click', () => startSession('targeted'));
+  $('toggleSolutionBtn').addEventListener('click', () => {
+    const expEl = $('explanation');
+    const isHidden = expEl.hidden;
+    expEl.hidden = !isHidden;
+    $('toggleSolutionBtn').textContent = isHidden
+      ? 'Masquer la démarche'
+      : 'Voir la démarche de la solution';
+  });
+
+  showScreen('intro');
 })();
