@@ -5,17 +5,6 @@
 
   const show = id => ['start', 'quiz', 'results'].forEach(x => { $(x).hidden = x !== id; });
 
-  function updateTargetButtonVisibility() {
-    if (!bank.length) {
-      $('target').hidden = true;
-      return;
-    }
-    const s = $('student').value.trim() || 'demo';
-    const h = CSTprogress.read(s);
-    const hasErrors = CSTselect.target(bank, h).length > 0;
-    $('target').hidden = !hasErrors;
-  }
-
   function start(m) {
     student = $('student').value.trim() || 'demo';
     mode = m;
@@ -26,7 +15,7 @@
       const msg = 'Aucune compétence à retravailler pour le moment. Clique sur « Commencer le quiz ».';
       $('notice').textContent = msg;
       $('resultnotice').textContent = msg;
-      updateTargetButtonVisibility();
+      $('practice').hidden = true;
       show('start');
       return;
     }
@@ -150,10 +139,9 @@
       });
     }
 
-    // Bouton d'entraînement ciblé sur l'écran des résultats uniquement s'il y a des erreurs en historique
+    // Afficher le bouton "Entraînement ciblé" uniquement après la fin du quiz s'il y a des erreurs
     const hasErrorsNow = CSTselect.target(bank, h).length > 0;
     $('practice').hidden = !hasErrorsNow;
-    updateTargetButtonVisibility();
 
     // Corrections détaillées
     $('reviews').replaceChildren();
@@ -172,7 +160,6 @@
   }
 
   function cancelQuiz() {
-    updateTargetButtonVisibility();
     show('start');
   }
 
@@ -184,23 +171,16 @@
     .then(q => {
       bank = q;
       $('notice').textContent = 'Historique enregistré uniquement dans ce navigateur.';
-      updateTargetButtonVisibility();
     })
     .catch(() => {
       $('notice').textContent = 'Chargement impossible. Utilise GitHub Pages ou un serveur local.';
       $('full').disabled = true;
-      $('target').disabled = true;
     });
 
-  $('student').addEventListener('input', updateTargetButtonVisibility);
   $('full').onclick = () => start('full');
-  $('target').onclick = () => start('target');
   $('next').onclick = next;
   $('cancel').onclick = cancelQuiz;
   $('again').onclick = () => start('full');
   $('practice').onclick = () => start('target');
-  $('home').onclick = () => {
-    updateTargetButtonVisibility();
-    show('start');
-  };
+  $('home').onclick = () => show('start');
 })();
