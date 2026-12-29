@@ -1,56 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" role="img" aria-label="Plan cartésien avec droite passant par (1 ; 5) et (4 ; 5)">
-  <rect width="420" height="340" rx="10" fill="#ffffff" stroke="#d1dee7" stroke-width="1"/>
-  <!-- Grid lines -->
-  <g stroke="#e6eef3" stroke-width="1">
-    <line x1="40.0" y1="40.0" x2="40.0" y2="300.0"/>
-    <line x1="88.6" y1="40.0" x2="88.6" y2="300.0"/>
-    <line x1="137.1" y1="40.0" x2="137.1" y2="300.0"/>
-    <line x1="185.7" y1="40.0" x2="185.7" y2="300.0"/>
-    <line x1="234.3" y1="40.0" x2="234.3" y2="300.0"/>
-    <line x1="282.9" y1="40.0" x2="282.9" y2="300.0"/>
-    <line x1="331.4" y1="40.0" x2="331.4" y2="300.0"/>
-    <line x1="380.0" y1="40.0" x2="380.0" y2="300.0"/>
-    <line x1="40.0" y1="300.0" x2="380.0" y2="300.0"/>
-    <line x1="40.0" y1="267.5" x2="380.0" y2="267.5"/>
-    <line x1="40.0" y1="235.0" x2="380.0" y2="235.0"/>
-    <line x1="40.0" y1="202.5" x2="380.0" y2="202.5"/>
-    <line x1="40.0" y1="170.0" x2="380.0" y2="170.0"/>
-    <line x1="40.0" y1="137.5" x2="380.0" y2="137.5"/>
-    <line x1="40.0" y1="105.0" x2="380.0" y2="105.0"/>
-    <line x1="40.0" y1="72.5" x2="380.0" y2="72.5"/>
-    <line x1="40.0" y1="40.0" x2="380.0" y2="40.0"/>
-  </g>
-  <!-- Axes -->
-  <g stroke="#14314b" stroke-width="2">
-    <line x1="40.0" y1="267.5" x2="380.0" y2="267.5"/>
-    <line x1="88.6" y1="40.0" x2="88.6" y2="300.0"/>
-  </g>
-  <polygon points="380.0,267.5 372.0,263.5 372.0,271.5" fill="#14314b"/>
-  <polygon points="88.6,40.0 84.6,48.0 92.6,48.0" fill="#14314b"/>
-  <text x="390.0" y="272.5" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#14314b">x</text>
-  <text x="84.6" y="30.0" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#14314b">y</text>
-  <g font-family="system-ui, sans-serif" font-size="10" fill="#577084">
-    <text x="40.0" y="282.5" text-anchor="middle">-1</text>
-    <text x="137.1" y="282.5" text-anchor="middle">1</text>
-    <text x="185.7" y="282.5" text-anchor="middle">2</text>
-    <text x="234.3" y="282.5" text-anchor="middle">3</text>
-    <text x="282.9" y="282.5" text-anchor="middle">4</text>
-    <text x="331.4" y="282.5" text-anchor="middle">5</text>
-    <text x="380.0" y="282.5" text-anchor="middle">6</text>
-    <text x="80.6" y="304.0" text-anchor="end">-1</text>
-    <text x="80.6" y="239.0" text-anchor="end">1</text>
-    <text x="80.6" y="206.5" text-anchor="end">2</text>
-    <text x="80.6" y="174.0" text-anchor="end">3</text>
-    <text x="80.6" y="141.5" text-anchor="end">4</text>
-    <text x="80.6" y="109.0" text-anchor="end">5</text>
-    <text x="80.6" y="76.5" text-anchor="end">6</text>
-    <text x="80.6" y="44.0" text-anchor="end">7</text>
-  </g>
-  <line x1="40.0" y1="105.0" x2="380.0" y2="105.0" stroke="#146a87" stroke-width="3"/>
-  <circle cx="137.1" cy="105.0" r="5.5" fill="#e5a633" stroke="#14314b" stroke-width="1.5"/>
-  <rect x="144.1" y="83.0" width="48" height="16" rx="3" fill="#ffffff" fill-opacity="0.88"/>
-  <text x="147.1" y="95.0" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#14314b">(1 ; 5)</text>
-  <circle cx="282.9" cy="105.0" r="5.5" fill="#e5a633" stroke="#14314b" stroke-width="1.5"/>
-  <rect x="289.9" y="83.0" width="48" height="16" rx="3" fill="#ffffff" fill-opacity="0.88"/>
-  <text x="292.9" y="95.0" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#14314b">(4 ; 5)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420">
+  <rect width="500" height="420" fill="#ffffff" rx="8"/>
+  <text x="250.0" y="20" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#14314b">GA-04-Q003 : Droite passant par (1 ; 5) et (4 ; 5)</text>
+  <line x1="45.0" y1="30.0" x2="45.0" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="45.0" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-5</text>
+  <line x1="84.1" y1="30.0" x2="84.1" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="84.1" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-4</text>
+  <line x1="123.2" y1="30.0" x2="123.2" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="123.2" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-3</text>
+  <line x1="162.3" y1="30.0" x2="162.3" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="162.3" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-2</text>
+  <line x1="201.4" y1="30.0" x2="201.4" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="201.4" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-1</text>
+  <line x1="240.5" y1="30.0" x2="240.5" y2="385.0" stroke="#14314b" stroke-width="2"/>
+  <line x1="279.5" y1="30.0" x2="279.5" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="279.5" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">1</text>
+  <line x1="318.6" y1="30.0" x2="318.6" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="318.6" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">2</text>
+  <line x1="357.7" y1="30.0" x2="357.7" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="357.7" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">3</text>
+  <line x1="396.8" y1="30.0" x2="396.8" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="396.8" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">4</text>
+  <line x1="435.9" y1="30.0" x2="435.9" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="435.9" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">5</text>
+  <line x1="475.0" y1="30.0" x2="475.0" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="475.0" y="222.5" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#577084">6</text>
+  <line x1="45.0" y1="385.0" x2="475.0" y2="385.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="389.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-6</text>
+  <line x1="45.0" y1="355.4" x2="475.0" y2="355.4" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="359.4" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-5</text>
+  <line x1="45.0" y1="325.8" x2="475.0" y2="325.8" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="329.8" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-4</text>
+  <line x1="45.0" y1="296.2" x2="475.0" y2="296.2" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="300.2" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-3</text>
+  <line x1="45.0" y1="266.7" x2="475.0" y2="266.7" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="270.7" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-2</text>
+  <line x1="45.0" y1="237.1" x2="475.0" y2="237.1" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="241.1" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">-1</text>
+  <line x1="45.0" y1="207.5" x2="475.0" y2="207.5" stroke="#14314b" stroke-width="2"/>
+  <line x1="45.0" y1="177.9" x2="475.0" y2="177.9" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="181.9" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">1</text>
+  <line x1="45.0" y1="148.3" x2="475.0" y2="148.3" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="152.3" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">2</text>
+  <line x1="45.0" y1="118.8" x2="475.0" y2="118.8" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="122.8" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">3</text>
+  <line x1="45.0" y1="89.2" x2="475.0" y2="89.2" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="93.2" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">4</text>
+  <line x1="45.0" y1="59.6" x2="475.0" y2="59.6" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="63.6" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">5</text>
+  <line x1="45.0" y1="30.0" x2="475.0" y2="30.0" stroke="#dbe5eb" stroke-width="1"/>
+  <text x="232.5" y="34.0" text-anchor="end" font-family="system-ui,sans-serif" font-size="11" fill="#577084">6</text>
+  <text x="485.0" y="211.5" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#14314b">x</text>
+  <text x="236.5" y="22.0" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#14314b">y</text>
+  <clipPath id="gridClip"><rect x="45" y="30" width="430" height="355"/></clipPath>
+  <line x1="45.0" y1="59.6" x2="475.0" y2="59.6" stroke="#146a87" stroke-width="3" clip-path="url(#gridClip)"/>
+  <circle cx="279.5" cy="59.6" r="5.5" fill="#e5a633" stroke="#14314b" stroke-width="1.5"/>
+  <text x="287.5" y="51.6" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#14314b">(1 ; 5)</text>
+  <circle cx="396.8" cy="59.6" r="5.5" fill="#e5a633" stroke="#14314b" stroke-width="1.5"/>
+  <text x="404.8" y="51.6" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#14314b">(4 ; 5)</text>
 </svg>
